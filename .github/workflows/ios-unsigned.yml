@@ -45,6 +45,25 @@ jobs:
       - name: Sync Capacitor iOS project
         run: npx cap sync ios
 
+      - name: Inject Fengniao API key
+        env:
+          FN_API_KEY: ${{ secrets.FN_API_KEY }}
+        run: |
+          set -euo pipefail
+          if [ -n "$FN_API_KEY" ]; then
+            python3 - <<'PY'
+          import os
+          p = "www/fengniao-key.js"
+          s = open(p, encoding="utf-8").read()
+          s = s.replace("YOUR_FENGNIAO_API_KEY_HERE", os.environ["FN_API_KEY"])
+          open(p, "w", encoding="utf-8").write(s)
+          print("API key injected")
+          PY
+          else
+            echo "No FN_API_KEY secret, keep placeholder"
+          fi
+          npx cap copy ios
+
       - name: Build unsigned archive
         run: |
           set -euo pipefail
