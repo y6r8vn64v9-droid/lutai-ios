@@ -1,0 +1,299 @@
+/* ============================================================
+   鹿台 v4.35 · 素白鎏金主题
+   全局素白底 + 鎏金字；对话框右上角等操作按钮保留深色便于辨识
+   仅覆盖观感，不改 DOM 结构与业务逻辑
+   ============================================================ */
+
+:root{
+  --brand:#9a7318; --brand-2:#a87f1e; --brand-3:#c9a94a;
+  --bg:#FCFBF6; --card:#FFFDF7;
+  --txt:#6b5216; --sub:#9a8348; --line:#e6d9b4;
+  --ok:#7d6b22; --warn:#b07a1a; --danger:#b04532;
+  --a:#a63a2a; --b:#9a7318; --c:#a08d5e;
+  --steel:#8a7434;
+  --shadow:0 2px 10px rgba(150,115,30,.08);
+  --shadow-lg:0 6px 18px rgba(150,115,30,.14);
+}
+
+/* ---------- 底色 ---------- */
+html,body,.phone{background:var(--bg)!important}
+body{color:var(--txt)}
+.phone{
+  background:
+    linear-gradient(rgba(176,141,43,.028) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(176,141,43,.028) 1px, transparent 1px),
+    var(--bg)!important;
+  background-size:22px 22px!important;
+  border:1px solid rgba(176,141,43,.22);
+}
+.boot-mask{background:var(--bg)!important}
+.views,.view{background:transparent!important}
+
+/* ---------- 鎏金渐变：仅用于少量标题/数字叶子节点，避免长列表性能开销 ---------- */
+.gold,
+.topbar h1,
+.hello .name,
+.stat .num,
+.board-cell .n,
+.amt,
+.me-head .t,
+.lic-title,
+.cat-section-nm,
+.modal-title,
+.detail-head .nm,
+.opp-section-title,
+.cat-subhead .nm,
+.kv .item .v,
+.tl-body .t{
+  background:linear-gradient(180deg,#f6e6a8 0%,#d8b449 22%,#aa7d1c 48%,#f3dd93 63%,#b98d29 82%,#8d6512 100%)!important;
+  -webkit-background-clip:text!important;background-clip:text!important;
+  -webkit-text-fill-color:transparent!important;
+}
+/* 渐变容器内的次要子元素恢复实色，避免被 text-fill:transparent 吞掉 */
+.amt small,
+.modal-title span,
+.topbar h1 span,
+.kv .item .v span,
+.tl-body .t span{
+  -webkit-text-fill-color:var(--sub)!important;background:none!important;
+}
+.topbar .sub,.hello .hi,.stat .lbl,.board-cell .l,.me-head .s,
+.detail-head .meta,.cust-body .meta,.todo-body .d,.tl-time,.file-meta,
+.prob,.opp .cust,.cat-kind-meta,.cat-section-desc,.group-title .cnt,
+.sub-title .cnt,.set-row .rv,.hist-date,.arch-item-time,.follow-time,
+.follow-p,.muted,.tiny,.foot-note,.empty,.lic-sub,.lic-hint,.cp-loading,.cp-more{
+  color:var(--sub)!important;opacity:1!important
+}
+
+/* ---------- 顶栏：素白 + 金线 ---------- */
+.topbar{
+  background:linear-gradient(180deg,#FFFDF7 0%,#FBF5E6 100%)!important;
+  border-bottom:1px solid rgba(176,141,43,.42);
+}
+.topbar:after,.topbar:before{border-color:rgba(176,141,43,.13)!important}
+.sec-title{color:#8a6814!important}
+.sec-title:before{background:linear-gradient(180deg,#d8b449,#9a7318)!important}
+.sec-title .more,.block-title .add,.arch-link,.back,.modal-back{color:#5c4a12!important}
+
+/* ---------- 卡片：淡金描边 ---------- */
+.card,.stat,.board-cell,.set-group,.opp,.search,.tabs,.block,.detail-head,
+.opp-group,.opp-section,.cat-group-block,.follow-box,.arch-card,.need-box,
+.contact-card,.lic-card,.lic-notice,.lic-result,.folder-path-bar,.loc-path-box,
+.prev-co-row,.set-row .ic,.cat-kind-ic,.loc-opt .lo-ic,.cat-section-ic,
+.stage,.badge,.tag,.mtag,.tl-body .tag{
+  border:1px solid rgba(176,141,43,.22)!important;
+  box-shadow:0 2px 10px rgba(150,115,30,.06)!important;
+}
+.card,.stat,.board-cell{
+  background:linear-gradient(180deg,#FFFDF7 0%,#FBF7EA 100%)!important;
+}
+.cat-section-card{
+  background:linear-gradient(115deg,#FFFDF7 0%,#FBF4E2 100%)!important;
+  border:1px solid rgba(176,141,43,.28)!important;
+  border-left:4px solid #b98d29!important;
+}
+.opp-section,.opp-group,.follow-box,.arch-card,.contact-card,
+.lic-card,.lic-notice,.lic-result,.folder-path-bar,.loc-path-box,.prev-co-row{
+  background:#FFFDF7!important;
+}
+.stage,.badge,.mtag,.tl-body .tag,.b-A,.b-B,.b-C,.b-D,.b-E,
+.s1,.s2,.s3,.s4{
+  background:rgba(176,141,43,.11)!important;color:#8a6514!important;
+}
+.block-title,.group-title,.sub-title,.opp-section-title,.cat-subhead .nm,
+.cat-group-block .block-title,.file-name,.cat-kind-lb,.cust-body .nm,
+.opp .nm,.todo-body .t,.follow-who,.arch-item-who,.set-row .lb{
+  color:#7a5d13!important
+}
+
+/* ---------- 我的页头像区 ---------- */
+.me-head{
+  background:linear-gradient(135deg,#FFFDF7 0%,#F7EFD9 100%)!important;
+  border-bottom:1px solid rgba(176,141,43,.4);
+}
+.me-head .av{
+  background:rgba(176,141,43,.12)!important;
+  border:2px solid rgba(176,141,43,.35)!important;
+  color:#9a7318!important;
+}
+.chip.on,.tabt.on{
+  background:linear-gradient(135deg,#c9a94a,#9a7318)!important;
+  color:#FFFCF2!important;border-color:#9a7318!important;
+}
+.tabbar{background:#FFFDF7!important;border-top:1px solid rgba(176,141,43,.35)!important}
+.tab{color:var(--sub)!important}
+.tab.on{color:#9a7318!important;font-weight:700}
+.switch{background:#ded2ae!important}
+.switch.on{background:#9a7318!important}
+.switch::after{background:#FFFDF7!important}
+
+/* ---------- 输入与表单 ---------- */
+input,select,textarea,
+.form-field input,.form-field select,.form-field textarea,
+.modal-search input,.tag-input,.inline-sel,.lic-field input,
+.lic-result input,.lic-issued input{
+  background:#FFFDF7!important;color:#6b5216!important;
+  -webkit-text-fill-color:#6b5216!important;
+  border:1px solid var(--line)!important;
+}
+/* 搜索框不要边框小方框（覆盖上面的通用输入框规则） */
+.search input{
+  background:transparent!important;color:#6b5216!important;
+  -webkit-text-fill-color:#6b5216!important;
+  border:none!important;outline:none!important;box-shadow:none!important;
+  -webkit-appearance:none;appearance:none;
+}
+.search input::-webkit-search-cancel-button,.search input::-webkit-search-decoration{-webkit-appearance:none!important;display:none!important}
+.form-field select:focus,.form-field textarea:focus,.form-field input:focus{border-color:#b98d29!important;background:#FFFDF7!important}
+.search svg,.set-row .ic svg,.cat-kind-ic svg,.loc-opt .lo-ic svg{color:#9a7318!important}
+
+/* ---------- 弹层 ---------- */
+.modal-mask{background:rgba(60,45,10,.42)!important}
+.modal{
+  background:#FFFDF7!important;
+  border:1px solid rgba(176,141,43,.45)!important;
+  box-shadow:0 14px 36px rgba(90,66,10,.20)!important;
+  color:var(--txt)!important;
+}
+.pick-list{background:#FFFDF7!important;border-color:var(--line)!important}
+.modal-item,.pick-item{border-bottom-color:var(--line)!important}
+.modal-cancel{color:#5c4a12!important}
+/* 对话框右上角「返回 / 进入 / 增加」及主操作按钮：保留深色实底，便于辨识（不鎏金） */
+.modal-primary,.lic-primary,.primary-btn,.cat-section-enter,
+.cat-group-block .cat-group-block .add,.cat-group-block .add,.c-edit,.ex-btn,.fab{
+  background:linear-gradient(135deg,#8f6f18,#6d5310)!important;
+  color:#FFF9E8!important;border-color:#6d5310!important;
+  -webkit-text-fill-color:#FFF9E8!important;
+}
+.cat-kind-enter,.row-open,.file-op,.edit-link,.inv-clear,.loc-path-file,
+.cat-group-block .cat-group-block .cat-kind-enter,.file-add,.op-btn,.btn,.add{
+  color:#5c4a12!important;border-color:rgba(120,92,18,.55)!important;
+  -webkit-text-fill-color:#5c4a12!important;
+  background:rgba(176,141,43,.08)!important;
+}
+.file-op.act-del,.cat-del,.set-row.danger .lb,.lic-err{color:#a43426!important}
+.file-op.act-share{color:#4c6a1a!important;border-color:#4c6a1a!important}
+.chip{color:#7a5d13!important;border-color:var(--line)!important}
+
+/* ---------- 附件 / 图标 ---------- */
+.file-ic{box-shadow:inset 0 0 0 1px rgba(255,255,255,.35)}
+.ext-wps,.ext-doc,.ext-et,.ext-xls{background:linear-gradient(135deg,#b9932f,#8a6a14)!important}
+.ext-pdf{background:linear-gradient(135deg,#c56a4a,#a03a2a)!important}
+.toast{background:rgba(60,45,10,.92)!important;color:#F3DD93!important}
+
+/* ---------- 退出页 ---------- */
+.ex-screen{background:var(--bg)!important}
+.ex-ic{background:rgba(176,141,43,.14)!important;color:#9a7318!important}
+.ex-t{color:#8a6514!important}
+.ex-p{color:var(--sub)!important}
+
+/* ============================================================
+   密码锁：素白底 + 汉篆「鹿台」 + 大楷鎏金题字
+   ============================================================ */
+#view-lock .lock{
+  background:#FCFBF6!important;
+  color:#8a6514!important;
+  padding:0!important;
+  justify-content:flex-start!important;
+  position:relative;
+  overflow-y:auto;
+  font-family:"STKaiti","KaiTi","华文楷体","楷体","Kaiti SC",serif!important;
+}
+#view-lock .lock .lock-ic{display:none!important}
+#view-lock .lock h2,#view-lock .lock p{display:none!important}
+
+/* 回纹金框 */
+#view-lock .lock .frame{
+  position:absolute;inset:14px;border:1.5px solid rgba(176,141,43,.45);
+  border-radius:18px;pointer-events:none;z-index:0;
+}
+#view-lock .lock .frame:before,#view-lock .lock .frame:after{
+  content:"";position:absolute;width:20px;height:20px;border:2px solid rgba(176,141,43,.8);
+}
+#view-lock .lock .frame:before{left:-2px;top:-2px;border-right:none;border-bottom:none;border-radius:16px 0 0 0}
+#view-lock .lock .frame:after{right:-2px;bottom:-2px;border-left:none;border-top:none;border-radius:0 0 16px 0}
+
+#view-lock .lock .inner{
+  position:relative;z-index:1;width:100%;
+  display:flex;flex-direction:column;align-items:center;
+  padding:calc(26px + env(safe-area-inset-top,0px)) 20px calc(12px + env(safe-area-inset-bottom,0px));
+}
+#view-lock .lock .brand{display:flex;align-items:center;gap:8px;margin-top:16px;height:auto}
+#view-lock .lock .seal-glyph{width:96px;height:96px;display:block;flex:none}
+#view-lock .lock .seal-glyph path{stroke:rgba(90,60,5,.35);stroke-width:1.2}
+#view-lock .lock .rule{
+  width:66%;height:1.5px;margin:18px 0 20px;
+  background:linear-gradient(90deg,transparent,rgba(176,141,43,.75),transparent);
+}
+#view-lock .lock .verse{width:100%;text-align:center;line-height:1.78}
+#view-lock .lock .verse .l1{font-size:23px;letter-spacing:2px;font-weight:700}
+#view-lock .lock .verse .ln{font-size:19px;letter-spacing:2px;margin-top:6px}
+/* 题字鎏金渐变（在通用 .gold 基础上加深描边阴影） */
+#view-lock .lock .gold{filter:drop-shadow(0 1px 0 rgba(120,86,10,.28)) drop-shadow(0 2px 3px rgba(150,110,20,.16))}
+
+#view-lock .lock .dots{display:flex;gap:18px;margin:30px 0 0;justify-content:center}
+@media (max-width:359px){#view-lock .lock .dots{gap:14px}}
+#view-lock .lock .dots i{
+  width:12px;height:12px;border-radius:50%;border:1.5px solid #b98d29;display:block;
+  box-shadow:0 0 0 2px rgba(185,141,41,.08) inset;
+}
+#view-lock .lock .dots i.fill{background:#b98d29;border-color:#b98d29}
+#view-lock .lock .hint{font-size:12px;letter-spacing:1px;margin-top:12px;opacity:.9}
+#view-lock .lock .keypad{
+  display:grid;grid-template-columns:repeat(3,64px);gap:11px 16px;
+  margin-top:18px;justify-content:center;
+}
+#view-lock .lock .key{
+  width:64px;height:52px;border-radius:13px;font-size:22px;font-weight:700;
+  background:rgba(185,141,41,.07)!important;
+  border:1px solid rgba(185,141,41,.28)!important;
+  color:#8a6514!important;-webkit-text-fill-color:#8a6514!important;
+  font-family:inherit!important;
+  transition:transform .08s,background .12s;
+}
+#view-lock .lock .key:active{background:rgba(185,141,41,.2)!important;transform:scale(.94)}
+#view-lock .lock .key.ghost{background:transparent!important;border-color:transparent!important;font-size:18px}
+#view-lock .lock .lock-tip{font-size:10px;letter-spacing:.5px;margin-top:18px;opacity:.72}
+
+/* 小屏兜底：压缩纵向空间，保证键盘完整可见 */
+@media (max-height:700px){
+  #view-lock .lock .inner{padding-top:calc(14px + env(safe-area-inset-top,0px))}
+  #view-lock .lock .brand{margin-top:6px}
+  #view-lock .lock .seal-glyph{width:72px;height:72px}
+  #view-lock .lock .rule{margin:10px 0 12px}
+  #view-lock .lock .verse .l1{font-size:20px}
+  #view-lock .lock .verse .ln{font-size:17px;margin-top:3px}
+  #view-lock .lock .dots{margin-top:14px}
+  #view-lock .lock .keypad{gap:7px 14px;margin-top:10px}
+  #view-lock .lock .key{height:42px;font-size:19px}
+  #view-lock .lock .lock-tip{margin-top:10px}
+}
+
+
+/* ============================================================
+   v5.02 · 鎏金字色强化：正文 / 次要文字 / 输入文字统一金系
+   保留标题鎏金渐变、深色侧栏白字与按钮白字，不再出现灰黑正文
+   ============================================================ */
+:root{--txt:#8a6514!important;--sub:#a0843e!important}
+body,.phone,.views,.view,.modal,.card,.block,.form-field,.form-field label,
+.kv .item .k,.cgrid .item .k,.block-title,.group-title,.file-name,.cust-body .nm,
+.opp .nm,.todo-body .t,.set-row .lb,.cat-kind-lb,.cf-msg,.modal-item,.ct-phone-add{
+  color:#8a6514!important;
+}
+input,select,textarea,.form-field input,.form-field select,.form-field textarea,
+.modal-search input,.tag-input,.inline-sel,.lic-field input,.lic-result input,
+.lic-issued input,.search input{
+  color:#8a6514!important;-webkit-text-fill-color:#8a6514!important;
+}
+
+/* ===== v5.07.1 名片 OCR / 语音速记拜访 ===== */
+.ct-ocr-btn,.voice-chip{background:var(--brand-1);color:#fff;border-color:var(--brand-1);font-weight:600}
+.voice-chip{float:right;margin-left:8px;min-height:26px;padding:3px 10px;font-size:12px;line-height:20px}
+#fVoiceBtn.on{background:#c0392b;border-color:#c0392b}
+#fVoiceBtn.off{opacity:.55}
+.ocr-modal{max-height:88vh;overflow-y:auto}
+.ocr-preview{margin:6px 0;text-align:center}
+.ocr-preview img{max-width:100%;max-height:180px;border-radius:10px;border:1px solid var(--line)}
+.ocr-status{font-size:12px;color:var(--sub);padding:6px 0;line-height:1.5}
+.ocr-actions{display:flex;gap:8px;margin:4px 0 10px}
+.ocr-actions .chip{min-height:34px;padding:7px 14px}
