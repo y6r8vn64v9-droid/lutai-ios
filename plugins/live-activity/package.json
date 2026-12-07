@@ -1,0 +1,17 @@
+{
+  "name": "@lutai/live-activity",
+  "version": "1.0.0",
+  "description": "Capacitor iOS plugin for Lutai Dynamic Island Live Activities",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "capacitor": {
+    "ios": {
+      "src": "ios"
+    }
+  },
+  "files": [
+    "ios",
+    "dist",
+    "Package.swift"
+  ]
+}
