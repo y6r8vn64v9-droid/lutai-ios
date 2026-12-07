@@ -1,0 +1,1946 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self' data: blob:; script-src 'self'; worker-src 'self' blob:; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self' data:; connect-src 'self' http: https:; manifest-src 'self' data:; frame-ancestors 'none'; base-uri 'none'; form-action 'self'">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+<title>鹿台</title>
+<!-- iOS 主屏幕 / 独立启动配置 -->
+<link rel="icon" href="data:image/png;base64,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">
+<link rel="apple-touch-icon" href="data:image/png;base64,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">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="鹿台">
+<meta name="theme-color" content="#1f3a5f">
+<style>
+  :root{
+    --brand:#17324f; --brand-2:#2b78ad; --brand-3:#3d93c9; --bg:#eef2f5; --card:#ffffff;
+    --txt:#1a2430; --sub:#5f6d7b; --line:#e2e8ee; --ok:#2c8768;
+    --warn:#c2762a; --danger:#c04436; --a:#c04436; --b:#2b78ad; --c:#8a97a3;
+    --steel:#5b6b7b; --shadow:0 2px 12px rgba(23,50,79,.10);
+    --shadow-lg:0 6px 18px rgba(23,50,79,.14);
+  }
+  *{box-sizing:border-box;margin:0;padding:0;-webkit-tap-highlight-color:transparent}
+  /* 去掉按钮点击后 Android WebView 显示的黄色焦点框，保留原有 :active 反馈 */
+  button,.tab,.key,a,[data-go],.modal-primary,.modal-cancel,.op-btn,.btn,.chip,.file-add{outline:none!important;-webkit-outline:none;-webkit-tap-highlight-color:transparent!important}
+  button:focus,button:focus-visible,.tab:focus,.key:focus,.tab:focus-visible,.key:focus-visible,[data-go]:focus{outline:none!important;box-shadow:none;-webkit-box-shadow:none}
+  body{font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei",sans-serif;background:#dfe5ea;color:var(--txt);min-height:100vh;min-height:100dvh;-webkit-text-size-adjust:100%;text-size-adjust:100%;display:flex;align-items:center;justify-content:center;padding:16px}
+  .phone{width:100%;max-width:400px;height:840px;max-height:94vh;max-height:94dvh;padding-top:env(safe-area-inset-top,0px);background:
+    linear-gradient(rgba(31,58,95,.035) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(31,58,95,.035) 1px, transparent 1px),
+    var(--bg);background-size:22px 22px;border-radius:30px;box-shadow:0 18px 50px rgba(20,35,55,.25);overflow:hidden;position:relative;display:flex;flex-direction:column}
+  @media (max-width:480px){
+    html,body{height:100vh;height:100dvh;overflow:hidden;background:var(--bg);overscroll-behavior:none}
+    body{padding:0;align-items:stretch;justify-content:stretch;background:var(--bg)}
+    .phone{width:100%;max-width:none;height:100vh;height:100dvh;max-height:none;border-radius:0;box-shadow:none;background:var(--bg)}
+  }
+
+  /* 顶栏 */
+  .topbar{padding:calc(18px + env(safe-area-inset-top)) 20px 12px;background:linear-gradient(120deg,#132b45 0%,#1e4165 48%,#2b6a96 100%);color:#fff;flex:none;position:relative;overflow:hidden}
+  .topbar:after{content:"";position:absolute;right:-30px;top:-40px;width:150px;height:150px;border:1px solid rgba(255,255,255,.08);border-radius:50%;pointer-events:none}
+  .topbar:before{content:"";position:absolute;right:20px;top:-70px;width:180px;height:180px;border:1px solid rgba(255,255,255,.06);border-radius:50%;pointer-events:none}
+  .topbar h1{font-size:19px;font-weight:600}
+  .topbar .sub{font-size:12px;opacity:.75;margin-top:3px}
+
+  /* 视图 */
+  .views{flex:1;overflow-y:auto;position:relative;overscroll-behavior:contain;-webkit-overflow-scrolling:touch}
+  .view{display:none;flex-direction:column;min-height:100%}
+  .view.active{display:flex}
+  /* 启动遮罩：与锁屏同色，初始化完成后淡出，避免首屏视图切换闪现 */
+  .boot-mask{position:absolute;inset:0;z-index:80;background:linear-gradient(160deg,#1f3a5f 0%,#274d72 60%,#2f5d86 100%);pointer-events:none;opacity:1;visibility:visible;transition:opacity .12s ease,visibility 0s linear .12s}
+  .booting .views,.booting .tabbar,.booting .fab{visibility:hidden}
+  .phone:not(.booting) .boot-mask{opacity:0;visibility:hidden}
+
+  /* 底部导航 */
+  .tabbar{flex:none;border-top:1px solid var(--line);background:var(--card);display:flex;position:relative;z-index:6;padding:6px 4px calc(6px + env(safe-area-inset-bottom,0px) + 16px)}
+  .tab{flex:1;min-width:0;display:flex;flex-direction:column;align-items:center;gap:3px;padding:6px 0;color:var(--sub);font-size:10px;cursor:pointer;border:none;background:none;white-space:nowrap}
+  .tab svg{width:20px;height:20px}
+  .tab.on{color:var(--brand-2);font-weight:600}
+  /* v4.78：+ 固定在底部导航中间（商机 / 新项目之间） */
+  .fab-slot{flex:0 0 52px;display:flex;align-items:center;justify-content:center}
+
+  /* 通用卡片 */
+  .card{background:var(--card);border-radius:14px;box-shadow:var(--shadow);padding:14px;margin:12px 16px}
+  .sec-title{font-size:14px;font-weight:600;margin:14px 16px 8px;display:flex;justify-content:space-between;align-items:center}
+  .sec-title .more{font-size:12px;color:var(--brand-2);font-weight:400;cursor:pointer}
+
+  /* 工作台 */
+  .hello{padding:20px 16px 6px}
+  .hello .hi{font-size:13px;color:var(--sub)}
+  .hello .name{font-size:21px;font-weight:700;margin-top:2px}
+  .stat-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:12px 16px}
+  .stat{background:var(--card);border-radius:14px;padding:14px 10px;text-align:center;box-shadow:var(--shadow)}
+  .stat .num{font-size:22px;font-weight:700;color:var(--brand)}
+  .stat .lbl{font-size:12px;color:var(--sub);margin-top:4px}
+  .board-row{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin:0 16px}
+  .board-cell{background:var(--card);border-radius:12px;padding:10px 6px;text-align:center;box-shadow:var(--shadow)}
+  .board-cell .n{font-size:17px;font-weight:700;color:var(--brand)}
+  .board-cell .l{font-size:11px;color:var(--sub);margin-top:3px}
+  .todo-time.overdue{color:var(--danger);font-weight:600}
+  .file-op.act-del{color:var(--danger);border-color:var(--danger)}
+  .file-op.act-share{color:#0a8f5b;border-color:#0a8f5b}
+  .file-more{text-align:center;color:var(--sub);font-size:12px;padding:10px 0;cursor:pointer}
+  .file-more:active{color:var(--brand)}
+  .catalog-del{position:absolute;top:4px;right:4px;width:20px;height:20px;border-radius:6px;background:rgba(255,255,255,.9);color:var(--danger);font-size:13px;line-height:20px;text-align:center;cursor:pointer;z-index:2}
+  .gph{position:relative}
+  .todo-item{display:flex;gap:12px;padding:12px 0;border-bottom:1px solid var(--line)}
+  .todo-item:last-child{border-bottom:none}
+  .dot{width:8px;height:8px;border-radius:50%;margin-top:7px;flex:none}
+  .todo-body{flex:1;min-width:0}
+  .todo-body .t{font-size:14px;font-weight:500}
+  .todo-body .d{font-size:12px;color:var(--sub);margin-top:3px}
+  .todo-time{font-size:12px;color:var(--warn);flex:none}
+
+  /* 搜索 */
+  .search{margin:12px 16px;display:flex;align-items:center;gap:8px;background:var(--card);border-radius:12px;padding:10px 12px;box-shadow:var(--shadow)}
+  .search svg{width:18px;height:18px;color:var(--sub)}
+  .search input{border:none;outline:none;flex:1;font-size:16px;background:none;color:var(--txt)}
+  .search .clear{flex:none;width:26px;height:26px;border-radius:50%;background:var(--line);color:var(--sub);display:none;align-items:center;justify-content:center;font-size:14px;line-height:1;cursor:pointer;position:relative}
+  .search .clear::after{content:"";position:absolute;left:-7px;right:-7px;top:-7px;bottom:-7px}
+  .search .clear.show{display:flex}
+  .region-row{display:flex;gap:8px}
+  .region-row select{flex:1;min-width:0}
+  .tag-box{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+  .tag-box .chips{padding:0;flex:1 1 auto;min-width:0}
+  .tag-input{flex:1 1 100%;min-width:120px;border:1px solid var(--line);border-radius:10px;padding:9px 10px;font-size:16px;background:#f7f9fb;color:var(--txt);outline:none;box-sizing:border-box}
+  /* 检索点选控件 */
+  .pick-box{position:relative}
+  .pick-list{position:absolute;left:0;right:0;top:calc(100% + 4px);background:#fff;border:1px solid var(--line);border-radius:12px;box-shadow:0 10px 24px rgba(31,58,95,.16);max-height:184px;overflow-y:auto;z-index:20}
+  .pick-item{padding:11px 12px;font-size:14px;cursor:pointer;border-bottom:1px solid var(--line);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  .pick-item:last-child{border-bottom:none}
+  .pick-item:active{background:var(--bg)}
+  .pick-empty{padding:12px;font-size:12px;color:var(--sub);text-align:center}
+  .chips{display:flex;gap:8px;padding:0 16px 4px;overflow-x:auto;min-width:0;max-width:100%}
+  .chips.wrap{flex-wrap:wrap;overflow-x:visible;padding-left:0;padding-right:0}
+  .chip{flex:none;font-size:12px;padding:6px 12px;border-radius:16px;background:var(--card);color:var(--sub);border:1px solid var(--line);cursor:pointer}
+  .chips.wrap .chip{max-width:100%;white-space:normal;line-height:1.35}
+  .chip.on{background:var(--brand);color:#fff;border-color:var(--brand)}
+  .chips.col{flex-direction:column;align-items:flex-start;gap:8px;padding:0}
+  .chips.col .chip{padding:8px 14px;min-width:130px;text-align:left}
+  .chips.grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:8px;padding:0}
+  .chips.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;padding:0}
+  .chips.grid-2 .chip,.chips.grid-3 .chip{min-width:0;flex:none;text-align:center;white-space:normal;line-height:1.35;padding:8px 6px}
+  /* v4.73：编辑客户弹窗每个标签栏独立方框，随标签增多自动增高 */
+  .form-field .chips.chip-box{border:1px solid var(--line);border-radius:10px;background:var(--card);padding:8px;min-height:42px;height:auto;overflow:visible;box-sizing:border-box}
+  .form-field .chips.chip-box.chips.wrap{flex-wrap:wrap;padding-left:8px;padding-right:8px}
+  .form-field .chips.chip-box .inline-tag{display:flex;align-items:center;gap:6px;flex-wrap:wrap;width:100%}
+  .chip-add{border-style:dashed;color:var(--brand-2)}
+  /* v4.70：设备标签「删除标签」模式，替代 v4.69 的逐标签 × */
+  .block-title .add.tag-del-toggle.on{background:#c62828;color:#fff;border-color:#c62828}
+  .equip-tags .chip.chip-deleting{border-color:#ef9a9a;background:#fff5f5;color:#c62828;outline:1px dashed #ef9a9a}
+  .equip-tags .chip.chip-deleting.on{background:#ffebee;border-color:#ef9a9a;color:#c62828}
+  /* v4.76：详情页设备标签——先在「编辑资料」配置标签，再由本页选择显示；点击标签弹窗编辑内容 */
+  .block-title .equip-pick{font-size:12px;color:var(--brand-2);border:1px solid var(--brand-2);border-radius:9px;padding:4px 10px;cursor:pointer;white-space:nowrap}
+  .equip-rows{margin-top:6px;width:100%}
+  .eq-card{padding:2px 0;cursor:pointer}
+  .eq-card-head{display:flex;align-items:center;justify-content:space-between;gap:10px}
+  .eq-card-name{font-size:13px;font-weight:600;color:var(--txt);word-break:break-all;line-height:1.4}
+  .eq-card-edit{font-size:12px;color:var(--brand-2);white-space:nowrap}
+  .eq-card-body{margin-top:6px;padding:8px 10px;border:1px solid var(--line);border-radius:10px;background:var(--card)}
+  /* v5.08：设备字段名上移为表头，行内只留值；品牌列加宽，数量略向内收，型号列仍最宽 */
+  .eq-item-head,.eq-item-row{display:grid;grid-template-columns:18px minmax(88px,1fr) 2.4fr 34px;gap:5px;align-items:center}
+  .eq-item-head{font-size:11px;color:var(--sub);padding:0 0 5px;line-height:1.4}
+  .eq-item-row{font-size:12px;color:var(--txt);line-height:1.6;padding:2px 0;align-items:baseline;word-break:break-all}
+  .eq-item-head span:nth-child(2),.eq-item-row span:nth-child(2){text-align:left}
+  .eq-item-head span:nth-child(3),.eq-item-row span:nth-child(3){text-align:left}
+  .eq-item-head span:nth-child(4),.eq-item-row span:nth-child(4){text-align:right;padding-right:8px}
+  .eq-item-head+.eq-item-row{border-top:none}
+  .eq-item-row+.eq-item-row{border-top:1px dashed var(--line)}
+  .eq-item-no{font-size:10px;color:var(--sub)}
+  .eq-item-empty{font-size:12px;color:var(--sub);padding:4px 0}
+  .eq-sep{height:1px;background:var(--line);margin:10px 0}
+  .eq-hint{font-size:11px;color:var(--sub);margin-top:8px}
+  .eq-empty{font-size:12px;color:var(--sub);padding:3px 0}
+  #equipPickModal,#equipEditModal,#fpEquipPickModal,#cuTagPickModal{z-index:86}
+  .ep-tags{display:flex;flex-wrap:wrap;gap:8px}
+  /* v4.86：新增/编辑客户「＋选择标签」弹窗，与客户详情设备标签同款 */
+  #cuTagPickTags .inline-tag{flex:1 1 100%;width:100%}
+  .form-field label #cuTypePick,.form-field label #cuIndustryPick{float:right;font-size:12px;color:var(--brand-2);cursor:pointer}
+  #cuTagPickDel .tag-del-toggle,.cu-pick-tools .tag-del-toggle{font-size:12px;color:var(--brand-2);border:1px solid var(--brand-2);border-radius:8px;padding:4px 10px;cursor:pointer}
+  #cuTagPickDel .tag-del-toggle.on,.cu-pick-tools .tag-del-toggle.on{background:#c62828;color:#fff;border-color:#c62828}
+  .cu-pick-tools{display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin-top:10px}
+  .cu-pick-tools input{flex:1;min-width:110px;border:1px solid var(--line);border-radius:8px;padding:7px 9px;font-size:13px;background:#f7f9fb;color:var(--txt);box-sizing:border-box;outline:none}
+  .cu-pick-tools .add-btn{font-size:12px;color:var(--brand-2);border:1px solid var(--brand-2);border-radius:8px;padding:5px 10px;cursor:pointer}
+  #cuTagPickTags .chip.chip-deleting,#epTags .chip.chip-deleting,#fpeTags .chip.chip-deleting{border-color:#ef9a9a;background:#fff5f5;color:#c62828;outline:1px dashed #ef9a9a}
+  #cuTagPickTags .chip.chip-deleting.on,#epTags .chip.chip-deleting.on,#fpeTags .chip.chip-deleting.on{background:#ffebee;border-color:#ef9a9a;color:#c62828}
+  .ee-head,.ee-row{display:grid;grid-template-columns:120px minmax(0,1fr) 48px 20px;gap:4px;align-items:center}
+  .ee-head{font-size:11px;color:var(--sub);padding:0 2px 6px}
+  .ee-row+.ee-row{margin-top:8px}
+  .ee-field{width:100%;min-width:0;height:36px;padding:5px 7px;border:1px solid var(--line);border-radius:8px;background:#f7f9fb;color:var(--txt);font-size:16px;box-sizing:border-box;outline:none}
+  .ee-field:focus{border-color:var(--brand-2);background:#fff}
+  .ee-act{display:inline-block;text-align:center;font-size:11px;color:var(--sub)}
+  .ee-act.rm{width:24px;height:24px;line-height:22px;border:1px solid #ef9a9a;border-radius:7px;background:#fff5f5;color:#c62828;font-size:16px;cursor:pointer;user-select:none}
+  .ee-tip{font-size:11px;color:var(--sub);margin-top:8px}
+  .equip-edit-actions{margin-top:8px}
+  .ct-import-btn{width:100%;min-height:42px;display:flex;align-items:center;justify-content:flex-start;font-size:14px;box-sizing:border-box}
+
+  /* 客户列表 */
+  .cust{display:flex;gap:12px;padding:13px 0;border-bottom:1px solid var(--line);cursor:pointer}
+  .cust:last-child{border-bottom:none}
+  /* 客户列表不再显示黑底白字首字母方块；保留隐藏规则以兼容旧缓存页面 */
+  .avatar{display:none!important}
+  .cust-body{flex:1;min-width:0}
+  .cust-body .top{display:flex;justify-content:space-between;align-items:center;gap:8px}
+  .cust-body .nm{font-size:15px;font-weight:600;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  .cust-body .meta{font-size:12px;color:var(--sub);margin-top:4px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  .badge{flex:none;font-size:11px;padding:2px 8px;border-radius:10px;font-weight:600}
+  .b-A{background:#fbeae8;color:var(--a)}
+  .b-B{background:#e8f2fa;color:var(--b)}
+  .b-C{background:#eef1f4;color:var(--c)}
+
+  /* 详情 */
+  .back{display:flex;align-items:center;gap:6px;font-size:13px;color:var(--brand-2);cursor:pointer;margin-bottom:10px;flex:none;white-space:nowrap}
+  .back svg{width:18px;height:18px}
+  .detail-head{padding:18px 16px;background:var(--card);box-shadow:var(--shadow);position:relative}
+  .head-row{display:flex;align-items:center;justify-content:space-between;gap:10px}
+  .edit-link{font-size:12px;color:var(--brand-2);border:1px solid var(--brand-2);border-radius:10px;padding:5px 11px;cursor:pointer;flex:none}
+  .edit-link.edit-red{color:#d9534f;border-color:#d9534f}
+  .del-cust-bar{padding:18px 16px 28px}
+  .del-cust-btn{font-size:14px;color:var(--danger);border:1px solid var(--danger);border-radius:12px;padding:12px 0;text-align:center;cursor:pointer;background:#fff;white-space:nowrap}
+  .head-actions{display:flex;gap:8px;align-items:center;flex:none;white-space:nowrap}
+  .edit-link,.del-link{white-space:nowrap}
+  .detail-head .nm{font-size:18px;font-weight:700}
+  .head-row .nm{flex:1;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  .detail-head .meta{font-size:13px;color:var(--sub);margin-top:6px;line-height:1.7}
+  .hist-list{margin-top:3px;display:flex;flex-direction:column;gap:5px}
+  .hist-item{display:flex;align-items:baseline;gap:8px;font-size:12px}
+  .hist-date{flex:none;color:var(--sub);font-size:11px}
+  .hist-co{min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  /* v3.85 联系人「之前所在公司」只读方框：公司名在左、转移年月靠右 */
+  .prev-co-block{border:1px solid var(--line);box-shadow:none}
+  .prev-co-list{display:flex;flex-direction:column;gap:6px}
+  .prev-co-row{display:flex;align-items:baseline;gap:10px;padding:8px 10px;border:1px solid var(--line);border-radius:8px;background:var(--card)}
+  .prev-co-name{flex:1;min-width:0;font-size:13px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  .prev-co-date{flex:none;margin-left:auto;font-size:12px;color:var(--sub)}
+  .prev-co-empty{font-size:12px;color:var(--sub);padding:4px 2px}
+  .kv{display:grid;grid-template-columns:1fr 1fr;gap:10px 14px}
+  .kv .item .k{font-size:11px;color:var(--sub)}
+  .kv .item .v{font-size:13px;margin-top:3px;word-break:break-all}
+  .tabs{display:flex;margin:12px 16px 0;background:var(--card);border-radius:12px;padding:4px}
+  .tabt{flex:1;text-align:center;font-size:13px;padding:8px 0;border-radius:9px;color:var(--sub);cursor:pointer}
+  .tabt.on{background:var(--brand);color:#fff;font-weight:600}
+  .tl{padding:6px 16px}
+  .tl-item{display:flex;gap:12px;padding:12px 0;border-bottom:1px solid var(--line)}
+  .tl-item:last-child{border-bottom:none}
+  .tl-time{flex:none;width:118px;font-size:11px;color:var(--sub);line-height:1.5}
+  .tl-body{flex:1;min-width:0}
+  .tl-body .tag{display:inline-block;font-size:11px;color:var(--brand-2);background:#e8f2fa;border-radius:8px;padding:2px 8px;margin-bottom:5px}
+  .tl-body .p{font-size:13px;line-height:1.6;word-break:break-all}
+  .visit-brief .tl-body .p{font-size:13px;line-height:1.5}
+  .visit-brief-time{color:var(--sub)}
+  /* 拜访记录整行可点击查看该次拜访详情 */
+  .visit-row{cursor:pointer;-webkit-tap-highlight-color:transparent}
+  .visit-row:active{background:rgba(47,127,184,.06)}
+  .visit-row .visit-more{display:block;margin-top:3px;font-size:11px;color:var(--brand-2)}
+  /* 附件：三个上传入口置顶一排，附件统一在下方 */
+  .up3row{display:flex;gap:6px;margin:2px 0 12px}
+  .up3btn{flex:1;min-width:0;text-align:center;border:1px dashed var(--line);border-radius:10px;padding:11px 2px;font-size:12px;color:var(--brand-2);cursor:pointer;background:rgba(255,255,255,.5)}
+  .up3btn:active{background:rgba(47,127,184,.1)}
+  .file-kind{display:inline-block;font-size:10px;color:var(--brand-2);background:#e8f2fa;border-radius:6px;padding:1px 6px;margin-right:6px;vertical-align:1px}
+  /* 行业标签就地输入，避免弹层层级问题 */
+  .inline-tag{display:flex;align-items:center;gap:6px;grid-column:1/-1;margin:2px 0}
+  .inline-tag-input{flex:1;min-width:0;border:1px solid var(--brand-2)!important;border-radius:8px;padding:7px 9px;font-size:13px}
+  .inline-tag-ok,.inline-tag-cancel{flex:none;padding:7px 11px;border-radius:8px;font-size:12px;cursor:pointer}
+  .inline-tag-ok{background:var(--brand-2);color:#fff}
+  .inline-tag-cancel{background:#eef1f4;color:#555}
+
+  /* 商机 */
+  .opp{margin:12px 16px;background:var(--card);border-radius:14px;box-shadow:var(--shadow);padding:14px}
+  .opp .head{display:flex;justify-content:space-between;align-items:flex-start;gap:8px}
+  .opp .nm{font-size:15px;font-weight:600}
+  .opp .cust{font-size:12px;color:var(--sub);margin-top:4px}
+  .stage{font-size:11px;padding:3px 10px;border-radius:10px;flex:none}
+  .s1{background:#eef1f4;color:var(--c)} .s2{background:#e8f2fa;color:var(--b)}
+  .s3{background:#fdf3e7;color:var(--warn)} .s4{background:#e9f5f0;color:var(--ok)}
+  .opp .foot{display:flex;justify-content:space-between;align-items:center;margin-top:12px;padding-top:12px;border-top:1px solid var(--line)}
+  .amt{font-size:16px;font-weight:700;color:var(--brand)}
+  .amt small{font-size:11px;color:var(--sub);font-weight:400}
+  .prob{font-size:12px;color:var(--sub)}
+
+  /* 我的 */
+  .me-head{padding:24px 16px;background:linear-gradient(135deg,#1f3a5f 0%,#2f5d86 100%);color:#fff;text-align:center}
+  .me-head .av{width:60px;height:60px;border-radius:50%;background:rgba(255,255,255,.18);margin:0 auto 10px;display:flex;align-items:center;justify-content:center;font-size:22px;font-weight:700}
+  .me-head .t{font-size:17px;font-weight:600}
+  .me-head .s{font-size:12px;opacity:.75;margin-top:3px}
+  .set-group{margin:12px 16px;background:var(--card);border-radius:14px;box-shadow:var(--shadow);overflow:hidden}
+  .set-row{display:flex;align-items:center;gap:12px;padding:15px 16px;border-bottom:1px solid var(--line);cursor:pointer}
+  .set-row:last-child{border-bottom:none}
+  .set-row .ic{width:30px;height:30px;border-radius:9px;background:#eef3f8;display:flex;align-items:center;justify-content:center;flex:none}
+  .set-row .ic svg{width:17px;height:17px;color:var(--brand)}
+  .set-row .lb{flex:1;min-width:0;font-size:14px}
+  .set-row.danger .lb{color:var(--danger)}
+  .set-row .rv{font-size:12px;color:var(--sub);min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  .switch{width:44px;height:25px;border-radius:14px;background:#d5dde3;position:relative;flex:none;transition:.2s;cursor:pointer}
+  .switch::after{content:"";position:absolute;top:3px;left:3px;width:19px;height:19px;border-radius:50%;background:#fff;box-shadow:0 1px 3px rgba(0,0,0,.2)}
+  .switch.on{background:var(--ok)}
+  .switch.on::after{left:22px}
+
+  /* 密码锁 */
+  .lock{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:24px;background:linear-gradient(160deg,#1f3a5f 0%,#274d72 60%,#2f5d86 100%);color:#fff}
+  .lock .lock-ic{width:64px;height:64px;border-radius:20px;background:rgba(255,255,255,.15);display:flex;align-items:center;justify-content:center;margin-bottom:18px}
+  .lock h2{font-size:19px;font-weight:600}
+  .lock p{font-size:13px;opacity:.75;margin-top:6px}
+  .dots{display:flex;gap:42px;margin:26px 0;justify-content:center}
+  @media (max-width:359px){ .dots{gap:30px} }
+  .dots i{width:16px;height:16px;border-radius:50%;border:1.5px solid rgba(255,255,255,.5);display:block}
+  .dots i.fill{background:#fff;border-color:#fff}
+  .keypad{display:grid;grid-template-columns:repeat(3,64px);gap:16px;margin-top:10px}
+  .key{height:56px;border-radius:16px;background:rgba(255,255,255,.12);color:#fff;font-size:22px;font-weight:600;border:none;cursor:pointer}
+  .key:active{background:rgba(255,255,255,.25)}
+  .key.ghost{background:none}
+  .lock-tip{margin-top:18px;font-size:12px;opacity:.6}
+
+  .toast{position:absolute;left:50%;bottom:150px;transform:translateX(-50%);background:rgba(20,30,40,.88);color:#fff;font-size:13px;padding:10px 16px;border-radius:10px;opacity:0;pointer-events:none;transition:.25s;white-space:normal;text-align:center;max-width:calc(100% - 32px);line-height:1.5;z-index:50}
+  .toast.show{opacity:1}
+  .fab{position:relative;right:auto;bottom:auto;width:44px;height:44px;border-radius:14px;background:var(--brand-2);color:#fff;display:flex;align-items:center;justify-content:center;box-shadow:0 5px 14px rgba(47,127,184,.4);cursor:pointer;z-index:7;touch-action:none;user-select:none;-webkit-user-select:none}
+  .fab svg{width:22px;height:22px;pointer-events:none}
+  /* v4.78：新建工厂项目卡片与列表 */
+  .factory-cat{background:var(--card);border-radius:14px;box-shadow:var(--shadow);margin:12px 16px;padding:12px}
+  .factory-cat-head{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:6px}
+  .factory-cat-title{font-size:14px;font-weight:600;word-break:break-all}
+  .factory-cat-cnt{font-size:11px;color:var(--sub);font-weight:400}
+  .factory-cat-enter{font-size:12px;color:var(--brand-2);cursor:pointer;white-space:nowrap}
+  .factory-cat-body{min-height:20px}
+  .factory-proj{padding:9px 0;border-bottom:1px solid var(--line);cursor:pointer}
+  .factory-proj:last-child{border-bottom:none}
+  .fp-name{font-size:13px;font-weight:600;line-height:1.5;word-break:break-all}
+  .fp-meta{display:flex;gap:10px;flex-wrap:wrap;margin-top:3px;font-size:11px;color:var(--sub);line-height:1.5}
+  .factory-empty{font-size:12px;color:var(--sub);padding:8px 0}
+  .factory-add-form{padding:0 16px}
+  .factory-add-form .form-field{margin-bottom:14px}
+  .factory-add-form textarea{min-height:90px}
+  .factory-add-form .chips .chip{font-size:12px;padding:7px 14px}
+  .verify-box{border:1px solid var(--line);border-radius:12px;padding:12px 12px 2px;margin:4px 0 14px;background:rgba(47,127,184,.04)}
+  .verify-box .verify-title{font-size:13px;font-weight:600;color:var(--brand-2);margin-bottom:12px;padding-left:2px}
+  .verify-box .form-field textarea{min-height:70px}
+  .factory-detail-actions{padding:0 16px 24px}
+  .fd-cat-select{width:100%;border:1px solid var(--line);border-radius:10px;padding:10px;font-size:14px;background:#f7f9fb;color:var(--txt);box-sizing:border-box}
+  /* v4.85：项目详情底部「一键转换」按钮，核实结果未完成时置灰并提示 */
+  .fd-convert-bar{padding:0 16px 4px}
+  .fd-convert-btn{width:100%;text-align:center;background:var(--brand-2);color:#fff;border-radius:12px;padding:12px 0;font-size:14px;font-weight:600;cursor:pointer;white-space:nowrap}
+  .fd-convert-btn.off{background:#eef2f5;color:var(--sub);border:1px solid var(--line)}
+
+  /* ===== 客户详情新增样式 ===== */
+  .link{color:var(--brand-2);text-decoration:underline;word-break:break-all;cursor:pointer}
+  .tag-row{display:flex;flex-wrap:wrap;gap:6px}
+  .mtag{font-size:11px;padding:3px 9px;border-radius:9px;background:#eef3f8;color:var(--brand)}
+  .kv .item.full{grid-column:1 / -1}
+  .intro-text{font-size:13px;line-height:1.7;color:var(--txt);word-break:break-all}
+  .block{margin:12px 16px;background:var(--card);border-radius:14px;box-shadow:var(--shadow);padding:14px}
+  .block-title{font-size:14px;font-weight:600;margin-bottom:10px;display:flex;justify-content:space-between;align-items:center}
+  .block-title .add{font-size:12px;color:var(--brand-2);cursor:pointer}
+  .contact-card{border:1px solid var(--line);border-radius:12px;padding:12px;margin-bottom:12px}
+  .contact-card:last-child{margin-bottom:0}
+  .contact-head{display:flex;justify-content:space-between;align-items:center;margin-bottom:8px}
+  .contact-head .cn{font-size:15px;font-weight:600}
+  .contact-head .cr{font-size:12px;color:var(--sub)}
+  .cgrid{display:grid;grid-template-columns:1fr 1fr;gap:8px 14px;margin:6px 0}
+  .cgrid .item .k{font-size:11px;color:var(--sub)}
+  .cgrid .item .v{font-size:13px;margin-top:2px;word-break:break-all}
+  .cards-ph{display:flex;gap:10px;margin-top:8px}
+  .ph{width:74px;height:52px;border:1px dashed var(--line);border-radius:9px;background:#f7f9fb;display:flex;flex-direction:column;align-items:center;justify-content:center;color:var(--sub);font-size:10px;gap:3px;cursor:pointer;overflow:hidden}
+  .ph-img{width:100%;height:100%;object-fit:cover;border-radius:8px}
+  .gph-del{position:absolute;top:3px;right:3px;width:22px;height:22px;border-radius:6px;background:rgba(255,255,255,.92);color:var(--danger);font-size:15px;line-height:22px;text-align:center;cursor:pointer;z-index:3}
+  .gph-del::after,.ph-del::after{content:"";position:absolute;left:-11px;right:-11px;top:-11px;bottom:-11px}
+  .ph-del{position:absolute;top:2px;right:2px;font-size:11px;color:#fff;background:rgba(220,60,60,.85);border-radius:5px;padding:3px 6px;cursor:pointer;z-index:3}
+  .ph{position:relative}
+  .ph svg{width:18px;height:18px}
+  .gallery{display:flex;flex-wrap:wrap;gap:10px;margin-top:8px}
+  .gph{width:96px;height:72px;border:1px dashed var(--line);border-radius:10px;background:#f7f9fb;display:flex;flex-direction:column;align-items:center;justify-content:center;color:var(--sub);font-size:10px;gap:3px;cursor:pointer;overflow:hidden}
+  .gph-img{width:100%;height:100%;object-fit:cover;border-radius:9px}
+  .img-prev-x{position:absolute;top:16px;right:16px;width:44px;height:44px;border-radius:50%;background:rgba(0,0,0,.55);color:#fff;display:flex;align-items:center;justify-content:center;font-size:26px;line-height:1;cursor:pointer;z-index:3}
+  .img-prev-img{max-width:90%;max-height:86%;object-fit:contain;border-radius:10px;transform-origin:center center;transition:transform .18s ease;touch-action:none;will-change:transform}
+  .img-prev-img.zoomed{cursor:grab;transition:none}
+  .gph svg{width:20px;height:20px}
+  .eq-text{font-size:13px;line-height:1.6;color:var(--txt);margin-bottom:6px;cursor:pointer;min-height:18px;word-break:break-all}
+  .eq-text.placeholder{color:var(--sub)}
+  .equip-tags{margin-top:6px;min-height:26px}
+  .equip-tags .chip{font-size:12px}
+  .b-D{background:#e9f5f0;color:var(--ok)}
+  .b-E{background:#eef1f4;color:var(--c)}
+  /* 联系人缩略行 */
+  .c-row{display:flex;align-items:center;gap:10px;padding:12px 0;min-height:44px;border-bottom:1px solid var(--line);cursor:pointer}
+  .c-row:last-child{border-bottom:none}
+  .c-row-main{flex:1;min-width:0}
+  .c-row-main .cn{font-size:14px;font-weight:600}
+  .c-row-main .cr{font-size:12px;color:var(--sub);margin-top:3px;line-height:1.55;word-break:break-all}
+  /* 联系人单行：姓名 / 职务 / 电话 同一排显示，节省页面空间 */
+  /* v4.52：多联系人纵向对齐——三列改用固定百分比宽度（内容不再影响列宽），
+     不论姓名长短，每一行的职务、电话都落在同一竖线上；
+     列间距用 box-sizing:border-box + padding-right，兼容不支持 flex gap 的旧 WebView */
+  .c-row-main.c-line{display:flex;align-items:center;white-space:nowrap;min-width:0;width:100%}
+  .c-row-main.c-line .cl-name{font-size:14px;font-weight:600;flex:0 0 24%;width:24%;box-sizing:border-box;padding-right:8px;min-width:0;overflow:hidden;text-overflow:ellipsis}
+  .c-row-main.c-line .cl-role{font-size:12px;color:var(--sub);flex:0 0 44%;width:44%;box-sizing:border-box;padding-right:8px;min-width:0;overflow:hidden;text-overflow:ellipsis}
+  .c-row-main.c-line .cl-phone{font-size:12px;color:var(--sub);flex:0 0 32%;width:32%;box-sizing:border-box;min-width:0;overflow:hidden;text-overflow:ellipsis}
+  /* 联系人列头：与数据行同列宽，提示每行对应的项目 */
+  .c-col-head{padding:2px 0 6px;font-size:11px;color:var(--sub);opacity:.75}
+  .c-col-head .cl-name{font-size:11px;color:var(--sub);font-weight:400}
+  .c-col-head .cl-role{font-size:11px;color:var(--sub)}
+  .c-col-head .cl-phone{font-size:11px;color:var(--sub)}
+  .c-edit{flex:none;font-size:11px;color:#fff;background:var(--brand-2);border:1px solid var(--brand-2);border-radius:9px;padding:4px 9px;cursor:pointer;white-space:nowrap}
+  /* v5.02：联系人电话多号码输入 */
+  .ct-phones{display:flex;flex-direction:column;gap:6px}
+  .ct-phone-row{display:flex;align-items:center;gap:6px}
+  .ct-phone-row .ct-phone-input{flex:1;min-width:0}
+  .ct-phone-del{flex:none;font-size:12px;color:var(--danger);border:1px solid var(--line);border-radius:8px;padding:7px 9px;cursor:pointer;background:var(--card)}
+  .ct-phone-add{display:inline-block;font-size:12px;color:var(--brand-2);border:1px dashed var(--line);border-radius:8px;padding:6px 10px;cursor:pointer}
+  .cf-msg{font-size:14px;color:var(--txt);line-height:1.55;margin-bottom:14px;min-height:20px}
+  /* 转移弹层 */
+  .modal-mask{position:fixed;top:0;left:0;right:0;bottom:0;inset:0;background:rgba(20,30,40,.45);display:flex;align-items:center;justify-content:center;z-index:60;padding:calc(16px + env(safe-area-inset-top)) 16px calc(16px + env(safe-area-inset-bottom));overflow:hidden;overscroll-behavior:contain;touch-action:none;-webkit-tap-highlight-color:transparent;opacity:0;visibility:hidden;pointer-events:none;transition:opacity .18s ease,visibility 0s linear .18s}
+  .modal-mask.show{opacity:1;visibility:visible;pointer-events:auto;transition:opacity .18s ease,visibility 0s}
+  #contactPickerModal{z-index:70}
+  #promptModal,#confirmModal{z-index:85}   /* 通用弹层需盖在「新增客户」等业务弹层之上 */
+  #fileActionModal{z-index:82}             /* 附件操作弹层盖在业务弹层之上，低于删除二次确认 */
+  .fa-name{font-size:13px;color:var(--sub);padding:10px 0 12px;word-break:break-all;line-height:1.5}
+  .fa-list{display:flex;flex-direction:column;gap:8px}
+  .fa-item{border:1px solid var(--line);border-radius:12px;padding:12px;text-align:center;font-size:14px;color:var(--brand-2);cursor:pointer}
+  .fa-item.danger{color:var(--danger);border-color:var(--danger)}
+  .modal{background:#fff;border-radius:18px;width:100%;max-width:360px;height:auto;max-height:86%;padding:18px;box-shadow:0 18px 50px rgba(0,0,0,.3);display:flex;flex-direction:column;overflow:hidden;transform:translateY(12px) scale(.98);opacity:0;transition:transform .22s cubic-bezier(.18,.75,.25,1),opacity .18s ease}
+  .modal-mask.show .modal{transform:translateY(0) scale(1);opacity:1}
+  @media (prefers-reduced-motion: reduce){ .modal-mask,.modal{transition:none!important} .modal{transform:none!important;opacity:1!important} }
+  .modal-body{flex:1 1 auto;min-height:0;min-width:0;max-width:100%;max-height:64vh;overflow-y:auto;overflow-x:hidden;padding-right:2px;-webkit-overflow-scrolling:touch;touch-action:pan-y;overscroll-behavior:contain}
+  /* 弹层期间不再改 .views 的 overflow：安卓 WebView 会因滚动容器重排而跳顶、晃动 */
+  .modal-scroll{height:86%;overflow-y:auto;min-height:0;flex:1;overscroll-behavior:contain;touch-action:pan-y;-webkit-overflow-scrolling:touch}
+  /* 数据互通中心内容多：整块可滚动，确保底部「应用所选」按钮在小屏可见可点 */
+  #syncModal .modal{display:block;overflow-y:auto;touch-action:pan-y;-webkit-overflow-scrolling:touch}
+  #syncModal #dcList{max-height:30vh;touch-action:pan-y;-webkit-overflow-scrolling:touch}
+  /* 长列表弹层底部取消/返回按钮不被 overflow:hidden 裁切 */
+  #transferTargets,#cpList,#exportsList,#oppTransferTargets,#fpArchiveTargets{flex:1 1 auto;min-height:0;max-height:60vh;overflow-y:auto;overscroll-behavior:contain;touch-action:pan-y;-webkit-overflow-scrolling:touch}
+  /* v4.82：弹层遮罩默认 touch-action:none 会吞掉列表触摸滚动；对含长列表的弹层放行 pan-y */
+  #oppTransferModal .modal-mask,#oppTransferModal,#fpArchiveModal,#fpArchiveModal .modal-mask{touch-action:pan-y}
+  #oppTransferTargets,#fpArchiveTargets{touch-action:pan-y!important;-webkit-overflow-scrolling:touch;overscroll-behavior:contain}
+  .modal-title{font-size:15px;font-weight:600;margin-bottom:12px;flex:none}
+  .modal-head{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:12px;flex:none}
+  .modal-head .modal-title{margin-bottom:0}
+  .modal-back{flex:none;font-size:14px;font-weight:400;color:var(--brand-2);cursor:pointer;white-space:nowrap}
+  .cp-title{display:flex;align-items:center;justify-content:space-between;gap:12px}
+  .cp-back{font-size:14px;font-weight:400;color:var(--brand-2);cursor:pointer;flex:none}
+  .cp-loading{padding:26px 12px;text-align:center;font-size:13px;color:var(--sub)}
+  .cp-more{padding:10px 4px 0;text-align:center;font-size:12px;color:var(--sub);line-height:1.5}
+  .modal-item{padding:13px 10px;border-bottom:1px solid var(--line);font-size:14px;cursor:pointer}
+  .modal-item:last-of-type{border-bottom:none}
+  .modal-item{padding:12px 0;border-bottom:1px solid var(--line);font-size:14px;cursor:pointer}
+  .modal-item:last-of-type{border-bottom:none}
+  .modal-cancel{margin-top:12px;text-align:center;font-size:14px;color:var(--sub);padding:10px;cursor:pointer}
+  /* FAB 弹出菜单：窄幅居中、高度自适应 */
+  #fabMenu{align-items:center;justify-content:center}
+  #fabMenu .modal{max-width:300px;padding:14px 16px;margin:auto}
+  #fabMenu .modal-item{padding:14px 4px;text-align:center}
+  #fabMenu .modal-cancel{margin-top:6px}
+  /* 附件文件行 */
+  .file-row{display:flex;align-items:center;gap:12px;padding:12px 0;border-bottom:1px solid var(--line);cursor:pointer}
+  .file-row:last-of-type{border-bottom:none}
+  .file-ic{width:42px;height:42px;border-radius:10px;display:flex;align-items:center;justify-content:center;font-size:11px;font-weight:700;color:#fff;flex:none;text-transform:uppercase}
+  .ext-wps,.ext-doc,.ext-et,.ext-xls{background:var(--brand-2)}
+  .ext-pdf{background:var(--danger)}
+  .file-main{flex:1;min-width:0}
+  .file-name{font-size:14px;font-weight:500;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  .file-meta{font-size:12px;color:var(--sub);margin-top:3px;min-width:0}
+  .file-ops{display:flex;gap:6px;flex:none}
+  .file-op{font-size:11px;color:var(--brand-2);border:1px solid var(--brand-2);border-radius:9px;padding:4px 10px;cursor:pointer;text-align:center;white-space:nowrap}
+  .file-add{margin-top:12px;border:1px dashed var(--line);border-radius:12px;padding:14px;text-align:center;color:var(--brand-2);font-size:13px;cursor:pointer}
+  /* 表单弹层 */
+  .form-field{margin-bottom:14px;min-width:0;max-width:100%}
+  .form-row{display:grid;grid-template-columns:1fr 1fr;gap:10px;align-items:start;width:100%}
+  .form-row>.form-field{width:100%;min-width:0;margin-bottom:14px}
+  .form-row .chips{gap:6px;padding:0}
+  .form-row .chips .chip{padding:8px 6px;font-size:12px;text-align:center}
+  .form-field label{display:block;font-size:12px;color:var(--sub);margin-bottom:6px}
+  .form-field label .fp-equip-pick,.form-field label #fpArchiveBtn{float:right;font-size:12px;color:var(--brand-2);cursor:pointer}
+  .fp-archive-val{border:1px solid var(--line);border-radius:10px;background:var(--card);padding:10px;font-size:14px;color:var(--txt);min-height:42px;box-sizing:border-box}
+  .form-field select,.form-field textarea,.form-field input{width:100%;max-width:100%;border:1px solid var(--line);border-radius:10px;padding:10px;font-size:16px;background:#f7f9fb;color:var(--txt);outline:none;box-sizing:border-box;transition:border-color .15s,background .15s}
+  .form-field select:focus,.form-field textarea:focus,.form-field input:focus{border-color:var(--brand-2);background:#fff}
+  .form-field textarea{resize:vertical;min-height:64px}
+  .modal-primary:active{background:#266896}
+  .chip:active,.pick-item:active{transform:scale(.98)}
+  #fTags{flex-wrap:wrap;gap:8px;padding:0}
+  .modal-actions{display:flex;gap:10px;margin-top:6px;background:#fff;padding-top:10px;flex:none}
+  .modal-actions .modal-cancel{flex:1;text-align:center;border:1px solid var(--line);border-radius:10px;padding:10px;cursor:pointer;margin-top:0}
+  .modal-primary{flex:1;text-align:center;background:var(--brand-2);color:#fff;border-radius:10px;padding:10px;cursor:pointer;font-size:14px}
+  .modal-danger-link{text-align:center;color:var(--danger);font-size:14px;padding:14px 10px 18px;cursor:pointer;margin-top:6px}
+  .modal-danger-link:active{opacity:.6}
+  /* 需求设备：外层大框 + 每个项目独立小方框 */
+  .need-box{border:1.5px solid #cddce8;border-radius:14px;padding:10px;background:transparent;display:flex;flex-direction:column;gap:9px}
+  .need-item{position:relative;display:flex;align-items:center;gap:8px;padding:10px 12px;border:1px solid #d5e2ee;border-radius:11px;background:transparent;box-shadow:0 1px 3px rgba(31,58,95,.06);cursor:pointer;transition:transform .12s,box-shadow .12s,border-color .12s}
+  .need-item:active{transform:scale(.985);box-shadow:0 2px 8px rgba(31,58,95,.12);border-color:var(--brand-2)}
+  .need-main{flex:1;min-width:0;display:flex;flex-direction:column}
+  .need-text{display:flex;align-items:center;justify-content:space-between;gap:10px;font-size:13px;line-height:1.6;color:var(--danger)}
+  .nt-name{flex:1;min-width:0;word-break:break-all}
+  .nt-time{flex:none;font-size:11px;color:var(--sub);white-space:nowrap}
+  .need-empty{color:var(--sub);font-size:13px;padding:6px 2px}
+  .modal-search{margin-bottom:12px}
+  /* 商机分组 */
+  .opp-group{margin:12px 16px;border:1px solid var(--line);border-radius:12px;padding:10px 12px 4px;background:var(--card)}
+  .group-title{font-size:14px;font-weight:600;margin:10px 0 8px;display:flex;align-items:center;gap:8px}
+  .group-title .cnt{font-size:11px;color:var(--sub);font-weight:400}
+  /* v4.59：客户页去掉独立「客户名单」框，「进入 / 收起」放到列表卡片右上方 */
+  .cust-list-head{display:flex;align-items:center;justify-content:flex-end;gap:12px;min-height:18px;margin:-4px 0 4px}
+  .cust-list-head .cnt{font-size:11px;color:var(--sub);font-weight:400}
+  .cust-list-head .arch-link{margin-left:0}
+  .sub-title{font-size:12px;color:var(--sub);margin:10px 0 6px;padding-left:4px;display:flex;align-items:center;gap:8px}
+  .group-title .arch-link,.sub-title .arch-link{margin-left:auto}   /* 商机界面「进入」统一靠所在行最右侧 */
+  .sub-title{position:relative}
+  .sub-title .year-amt{position:absolute;left:50%;transform:translateX(-50%);margin-left:0;font-size:12px;font-weight:600;color:var(--txt);white-space:nowrap}   /* 该年成功项目成交金额合计，居中 */
+  .sub-title .arch-link{margin-left:auto}   /* 「进入」保持靠右 */
+  /* 结束项目大框：把成功 / 失败两栏整体圈起来 */
+  .opp-section{margin:16px 16px 20px;border:1.5px solid var(--line);border-radius:14px;padding:12px 12px 4px;background:#f7f9fb}
+  .opp-section-title{font-size:15px;font-weight:600;display:flex;align-items:center;gap:8px;padding-bottom:8px;margin-bottom:2px;border-bottom:1px solid var(--line)}
+  .opp-section-title .cnt{font-size:11px;color:var(--sub);font-weight:400}
+  .opp-section .opp-group{margin:10px 0}
+  /* 编辑弹窗：自动分栏只读提示 + 结果说明 */
+  .field-hint{font-size:11px;color:var(--sub);margin-top:6px}
+  .pin-tag{display:inline-block;vertical-align:middle;margin-left:6px;font-size:10px;font-weight:500;color:var(--brand);border:1px solid var(--brand);border-radius:5px;padding:1px 5px;line-height:1.4}
+  .empty{font-size:12px;color:var(--sub);padding:10px 4px}
+  .opp-row{display:flex;align-items:center;gap:10px;background:var(--card);border-radius:12px;padding:13px 14px;margin-bottom:8px;box-shadow:var(--shadow);cursor:pointer}
+  .opp-row-main{flex:1;min-width:0}
+  .opp-row-name{display:flex;align-items:baseline;gap:8px;font-size:14px;font-weight:600;min-width:0}
+  .opp-row-name .orn{flex:1;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  .opp-row-name .opp-row-time{margin-left:auto;flex:none;font-size:12px;font-weight:400;color:var(--sub);white-space:nowrap}
+  .opp-row-cust{font-size:12px;color:var(--sub);margin-top:3px;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  .opp-row-arrow{color:var(--sub);font-size:18px}
+  .comp-item{padding:10px 0;border-bottom:1px solid var(--line)}
+  .comp-item:last-child{border-bottom:none}
+  .comp-name{font-size:13px;font-weight:600;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  .comp-sol{font-size:12px;color:var(--sub);margin-top:3px;line-height:1.6;word-break:break-all}
+  /* 跟进行 */
+  .follow-row{display:flex;flex-direction:column;gap:5px;padding:13px 0;border-bottom:1px solid var(--line);cursor:pointer}
+  .follow-row-top{display:flex;gap:10px;align-items:baseline;min-width:0}
+  .follow-who{flex:1;font-size:14px;font-weight:600;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  .follow-time{flex:none;font-size:11px;color:var(--sub);line-height:1.5;white-space:nowrap}
+  .follow-p{font-size:12px;color:var(--sub);line-height:1.5;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;min-width:0}
+  .follow-box{border:1px solid var(--line);border-radius:12px;padding:12px 14px;margin-bottom:14px;background:#fff}
+  .follow-box-title{display:flex;justify-content:space-between;align-items:center;font-size:14px;font-weight:600;margin-bottom:8px}
+  .follow-empty{color:var(--sub);font-size:13px;padding:10px 0}
+  .follow-row.ro{opacity:.62}
+  .arch-link{flex:none;font-size:12px;color:var(--brand-2);cursor:pointer}  /* 与「待跟进」行右侧「全部」(.sec-title .more) 同色 */
+  .arch-group-title{font-size:13px;font-weight:600;margin:14px 0 10px;color:var(--sub)}
+  .arch-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:10px;min-width:0}
+  .arch-cell{display:flex;align-items:center;justify-content:space-between;gap:8px;border:1px solid var(--line);border-radius:12px;padding:16px 14px;background:#fff;cursor:pointer;min-width:0;-webkit-tap-highlight-color:transparent}
+  .arch-cell .ac-name{font-size:15px;font-weight:600;white-space:nowrap}
+  .arch-cell .ac-cnt{font-size:12px;color:var(--sub);white-space:nowrap}
+  .arch-cell:active{background:var(--bg)}
+  .arch-year-row{margin-bottom:16px}
+  .arch-year-row:last-child{margin-bottom:0}
+  .arch-year-label{font-size:13px;color:var(--brand-2);font-weight:600;margin:0 0 8px}
+  .arch-card{border:1px solid var(--line);border-radius:12px;padding:12px;background:#fff;min-width:0;overflow:hidden}
+  .arch-card-head{display:flex;justify-content:space-between;align-items:center;font-size:13px;font-weight:600;margin-bottom:8px;min-width:0}
+  .arch-card-head>span:first-child{min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  .arch-item{padding:8px 0;border-bottom:1px dashed var(--line);min-width:0;overflow:hidden}
+  .arch-item:last-child{border-bottom:none}
+  .arch-item-time{font-size:11px;color:var(--sub)}
+  .arch-item-who{font-size:13px;font-weight:600;margin:3px 0;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  .arch-item-p{font-size:12px;color:var(--sub);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;min-width:0}
+  /* 产品目录 */
+  .cat-group{margin:10px 0}
+  .cat-name{font-size:13px;font-weight:600;margin-bottom:8px}
+  .cat-kind-row{display:flex;align-items:center;gap:12px;padding:13px 2px;border-bottom:1px solid var(--line);cursor:pointer}
+  .cat-kind-row:last-child{border-bottom:none}
+  .cat-kind-ic{width:30px;height:30px;border-radius:9px;background:#eef3f8;display:flex;align-items:center;justify-content:center;flex:none;color:var(--brand)}
+  .cat-kind-ic svg{width:16px;height:16px}
+  .cat-kind-lb{flex:1;min-width:0;font-size:14px;word-break:break-all}
+  .cat-kind-meta{font-size:11px;color:var(--sub);margin-top:2px}
+  .cat-kind-enter{flex:none;font-size:12px;color:var(--brand-2);border:1px solid var(--brand-2);border-radius:9px;padding:5px 12px;white-space:nowrap}
+  .cat-kind-empty{padding:14px 2px;color:var(--sub);font-size:13px}
+  .cat-subhead{display:flex;align-items:center;gap:10px;margin:4px 0 10px}
+  .cat-subhead .nm{font-size:15px;font-weight:600;flex:1;min-width:0;word-break:break-all}
+  .row-open{flex:none;font-size:11px;color:var(--brand-2);border:1px solid var(--brand-2);border-radius:8px;padding:4px 10px;white-space:nowrap;cursor:pointer}
+  .loc-opt{display:flex;align-items:center;gap:12px;padding:13px 4px;border-bottom:1px solid var(--line);cursor:pointer}
+  .loc-opt:last-of-type{border-bottom:none}
+  .loc-opt .lo-ic{width:30px;height:30px;border-radius:9px;background:#eef3f8;display:flex;align-items:center;justify-content:center;flex:none;color:var(--brand)}
+  .loc-opt .lo-ic svg{width:16px;height:16px}
+  .loc-opt .lo-lb{flex:1;min-width:0;font-size:14px}
+  .loc-opt .lo-desc{font-size:11px;color:var(--sub);margin-top:2px}
+  .loc-opt.on{background:#f2f7fc;border-radius:10px}
+  /* 固定备份位置对话框：上地址框 + 下打开框 */
+  .loc-fixed{display:flex;flex-direction:column;gap:12px}
+  .loc-path-box{border:1px solid var(--line);background:#f7f9fb;border-radius:12px;padding:13px 13px}
+  .loc-path-cap{font-size:12px;color:var(--sub);margin-bottom:7px;display:flex;align-items:center;gap:6px}
+  .loc-path-cap svg{width:14px;height:14px;color:var(--brand)}
+  .loc-path-val{font-size:13px;color:var(--txt);line-height:1.6;word-break:break-all;font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
+  .loc-path-file{font-size:12px;color:var(--brand-2);margin-top:8px;word-break:break-all}
+  .loc-open-box{display:flex;align-items:center;gap:12px;border:1px solid var(--brand-2);background:#fff;border-radius:12px;padding:14px 13px;cursor:pointer}
+  .loc-open-box:active{background:#f2f7fc}
+  .loc-open-box .lo-ic{width:32px;height:32px;border-radius:9px;background:var(--brand-2);color:#fff;display:flex;align-items:center;justify-content:center;flex:none}
+  .loc-open-box .lo-ic svg{width:17px;height:17px}
+  .loc-open-box .lo-lb{flex:1;font-size:14px;color:var(--brand-2);font-weight:600}
+  .loc-open-box .lo-arrow{color:var(--brand-2);font-size:18px}
+  .folder-path-bar{display:flex;align-items:center;gap:8px;background:#f7f9fb;border:1px solid var(--line);border-radius:10px;padding:10px 12px;margin-bottom:8px;font-size:12px;color:var(--sub);line-height:1.5;word-break:break-all}
+  .folder-path-bar svg{width:15px;height:15px;flex:none;color:var(--brand)}
+  .inline-sel{width:100%;border:1px solid var(--line);border-radius:9px;padding:8px;font-size:16px;background:#f7f9fb;color:var(--txt);outline:none}
+  .modal-search input{width:100%;border:1px solid var(--line);border-radius:10px;padding:10px;font-size:16px;background:#f7f9fb;color:var(--txt);outline:none;box-sizing:border-box}
+
+  /* ===== iOS / Safari 兜底适配 ===== */
+  input,select,textarea{font-family:inherit}
+  input[type="date"]{-webkit-appearance:none;appearance:none}
+  .modal-actions{padding-bottom:calc(10px + env(safe-area-inset-bottom))}
+  .views{-webkit-overflow-scrolling:touch}
+  .lock{padding-top:24px;padding-bottom:calc(24px + env(safe-area-inset-bottom))}
+
+  /* ===== v3.43 字体优化 · 反应速度 · 工业机械风美化 ===== */
+  /* 字体层级：正文15 / 次要13 / 辅助12，参考主流 App 可读性 */
+  .hello .hi,.topbar .sub,.stat .lbl,.board-cell .l,.tab,.arch-item-time{font-size:12px}
+  .sec-title,.block-title,.cell-t,.op-name,.cust-name,.list-name,.set-row .lb,.detail-head .nm{font-size:15px}
+  .item .k,.item .v,.form-field label,.todo-body,.chip,.arch-item-who,.file-name,.cat-kind-lb{font-size:14px}
+  .item .v,.chip,.arch-item-who{line-height:1.45}
+  .topbar h1{font-size:20px}
+  .hello .name{font-size:22px}
+  .stat .num,.board-cell .n{font-size:23px}
+  .cat-kind-meta,.file-meta,.arch-item-p,.set-row .d{font-size:12px}
+  .foot-note,.muted,.tiny{font-size:12px}
+
+  /* 卡片工业质感：轻微金属渐变 + 内高光 */
+  .card,.stat,.board-cell{background:linear-gradient(180deg,#fff 0%,#fbfcfe 100%);border:1px solid rgba(23,50,79,.05)}
+  .stat,.board-cell{box-shadow:var(--shadow);transition:box-shadow .15s,transform .08s}
+  .stat:active,.board-cell:active{transform:scale(.97);box-shadow:var(--shadow-lg)}
+  .card{box-shadow:var(--shadow)}
+
+  /* 按钮即时反馈：transform 不加 transition，点下瞬间响应 */
+  .modal-primary,.modal-cancel,.file-op,.chip,.cat-kind-enter,.cat-section-enter,.add,.op-btn,.btn,.fab,
+  .detail-head .back,.arch-link,.set-row,.tab,.file-add,.seg-item,.primary-btn{gap:0}
+  .modal-primary:active,.file-op:active,.cat-kind-enter:active,.cat-section-enter:active,
+  .chip:active,.add:active,.tab:active,.file-add:active,.op-btn:active,.btn:active{transform:scale(.94);opacity:.82}
+  .modal-primary,.modal-cancel,.file-op,.cat-kind-enter,.cat-section-enter,.chip,.tab,.file-add,.btn,.op-btn{transition:background .15s,color .15s,border-color .15s}
+  .switch{transition:.15s}
+
+  /* 目录栏目卡片（第一层：机床设备 / 检测设备） */
+  .cat-sections{display:flex;flex-direction:column;gap:14px;margin:6px 0}
+  .cat-section-card{display:flex;align-items:center;gap:14px;background:linear-gradient(115deg,#ffffff 0%,#f6f9fc 100%);
+    border:1px solid rgba(23,50,79,.08);border-left:4px solid var(--brand-2);border-radius:14px;padding:18px 14px;
+    box-shadow:var(--shadow);cursor:pointer;transition:box-shadow .15s,transform .08s}
+  .cat-section-card:active{transform:scale(.98);box-shadow:var(--shadow-lg)}
+  .cat-section-ic{width:46px;height:46px;border-radius:12px;flex:none;display:flex;align-items:center;justify-content:center;
+    background:linear-gradient(145deg,#e8f1f8,#d6e7f3);color:var(--brand-2);box-shadow:inset 0 1px 0 rgba(255,255,255,.8)}
+  .cat-section-ic svg{width:26px;height:26px}
+  .cat-section-lb{flex:1;min-width:0}
+  .cat-section-nm{font-size:16px;font-weight:700;color:var(--brand)}
+  .cat-section-desc{font-size:12px;color:var(--sub);margin-top:2px}
+  .cat-section-meta{font-size:11px;color:var(--brand-2);margin-top:5px}
+  .cat-section-enter{flex:none;font-size:13px;color:#fff;background:var(--brand-2);border-radius:9px;padding:7px 14px;white-space:nowrap}
+
+  /* 目录分组块（第二层：国产 / 进口） */
+  .cat-group-block{background:var(--card);border-radius:14px;box-shadow:var(--shadow);padding:14px;margin:0 0 14px;border:1px solid rgba(23,50,79,.05)}
+  .cat-group-block .block-title{font-size:15px;font-weight:700;color:var(--brand);padding-bottom:8px;border-bottom:2px solid var(--line)}
+  .cat-group-block .block-title .blk-name{display:flex;align-items:center;gap:7px}
+  .cat-group-block .block-title .blk-name:before{content:"";width:7px;height:7px;border-radius:2px;background:var(--brand-2);transform:rotate(45deg)}
+  .cat-group-block .block-title .add{font-size:13px;color:#fff;background:var(--brand-2);padding:5px 12px;border-radius:9px}
+  .cat-group-block .cat-kind-row{border-radius:9px;padding:11px 8px;margin-bottom:4px;border:1px solid transparent}
+  .cat-group-block .cat-kind-row:active{background:#f2f7fb}
+  .cat-group-block .cat-kind-ic{background:#eef3f8}
+  .cat-group-block .cat-kind-enter{background:var(--brand-2);color:#fff}
+
+  /* 软件授权：所有权声明与激活门禁 */
+  .lic-wrap{padding:48px 22px 30px;display:flex;flex-direction:column;align-items:center;min-height:100%}
+  .lic-logo{width:58px;height:58px;border-radius:16px;background:var(--brand);color:#fff;display:flex;align-items:center;justify-content:center;font-size:19px;font-weight:700;letter-spacing:1px}
+  .lic-title{font-size:19px;font-weight:700;color:var(--brand);margin-top:14px}
+  .lic-sub{font-size:12px;color:var(--sub);margin-top:4px}
+  .lic-notice{margin-top:16px;font-size:12px;line-height:1.8;color:var(--txt);text-align:center;background:#f5f8fb;border:1px solid var(--line);border-radius:12px;padding:10px 12px;width:100%}
+  .lic-card{width:100%;background:#fff;border:1px solid var(--line);border-radius:12px;padding:4px 12px;margin-top:14px}
+  .lic-card-row{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:9px 0;font-size:12px;color:var(--sub);border-bottom:1px solid var(--line)}
+  .lic-card-row:last-child{border-bottom:0}
+  .lic-card-row b{color:var(--txt);font-size:12px;word-break:break-all;text-align:right}
+  .lic-card-row .lic-dev-edit{flex:1;min-width:0;max-width:65%;border:0;border-bottom:1px dashed var(--brand);background:transparent;text-align:right;color:var(--brand);font-size:12px;padding:2px 0;outline:none;box-sizing:border-box;font-family:inherit}
+  .lic-card-row .lic-dev-edit:focus{border-bottom-style:solid}
+  .lic-field{width:100%;margin-top:18px}
+  .lic-field label,.lic-result label{display:block;font-size:12px;color:var(--sub);margin-bottom:6px}
+  .lic-field input,.lic-result input,.lic-issued input{width:100%;border:1px solid var(--line);border-radius:10px;padding:11px 12px;font-size:16px;color:var(--txt);background:#fff;box-sizing:border-box}
+  .lic-err{min-height:18px;color:#d9534f;font-size:12px;margin-top:6px;width:100%}
+  .lic-primary{width:100%;text-align:center;background:var(--brand);color:#fff;border-radius:11px;padding:12px;font-size:14px;cursor:pointer;margin-top:6px}
+  .lic-primary:active{opacity:.85}
+  .lic-hint{font-size:11px;color:var(--sub);line-height:1.7;margin-top:14px;width:100%}
+  /* v4.49 作者证书区 */
+  .lic-author{margin-top:16px;width:100%;border-top:1px dashed var(--line);padding-top:12px}
+  .lic-author-t{font-size:12px;color:var(--brand);font-weight:600;text-align:center;margin-bottom:2px}
+  .lic-author-s{font-size:10px;color:var(--sub);text-align:center;line-height:1.6;margin-bottom:2px}
+  .lic-author .lic-field,.lic-author .form-field{margin-top:10px}
+  .lic-own{font-size:12px;line-height:1.7;color:var(--brand);background:#f5f8fb;border-radius:10px;padding:9px 10px;margin-bottom:10px}
+  .lic-result{margin-top:12px;padding:10px;border:1px dashed var(--brand-2);border-radius:10px;background:#f8fbfe}
+  .lic-issued{margin-top:6px}
+  .lic-issued .lic-row{display:flex;justify-content:space-between;gap:10px;font-size:11px;color:var(--sub);padding:7px 0;border-bottom:1px solid var(--line);word-break:break-all}
+  .lic-issued .lic-row:last-child{border-bottom:0}
+  .lic-mtitle{display:flex;align-items:center;gap:10px}
+  .lic-back{font-size:13px;font-weight:400;color:var(--brand-2);cursor:pointer;flex:none;padding:2px 4px}
+
+
+  /* v3.88 发票栏：统计 + 一键清空 */
+  .inv-bar{display:flex;align-items:center;justify-content:space-between;gap:10px;margin:2px 0 10px}
+  .inv-stat{font-size:12px;color:var(--sub)}
+  .inv-clear{flex:none;font-size:12px;color:#c0493b;background:#fff;border:1px solid #e6b3ac;border-radius:8px;padding:6px 12px;cursor:pointer;-webkit-tap-highlight-color:transparent;white-space:nowrap}
+  /* v3.88 静止「已退出」页：被系统带回前台时只显示这一张，不再渲染业务界面 */
+  .ex-screen{position:fixed;inset:0;z-index:99998;background:#f5f7fa;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;padding:32px;text-align:center;box-sizing:border-box}
+  .ex-ic{width:64px;height:64px;border-radius:50%;background:#e8f2ff;color:#2f6bff;font-size:32px;line-height:64px}
+  .ex-t{font-size:19px;font-weight:700;color:#1f2a3a}
+  .ex-p{font-size:13px;color:#6b7684;line-height:1.7;max-width:280px}
+  .ex-btn{margin-top:8px;border:none;background:#2f6bff;color:#fff;font-size:15px;font-weight:600;padding:11px 30px;border-radius:10px;cursor:pointer}
+</style>
+<style id="uiPolish404">
+  /* ===== v4.04 界面美化（只改观感，不动结构）===== */
+  body{font-size:15px;line-height:1.56;-webkit-text-size-adjust:100%}
+  .p{font-size:14px;line-height:1.66}
+  .sec-title{font-size:13.5px;letter-spacing:.4px;margin:16px 2px 8px}
+  .set-row{padding:14px 16px}
+  .set-row .lb{font-size:15px;font-weight:500}
+  .set-row .rv{font-size:13px;max-width:46%;text-align:right}
+  .set-group{border-radius:14px}
+  .cust{padding-top:13px;padding-bottom:13px}
+  .cust .name{font-size:15.5px}
+  .cust .sub{font-size:12.5px}
+  .tab{font-size:11.5px}
+  .tab .ic svg{width:22px;height:22px}
+  .btn,.modal-primary,.modal-cancel,.set-row{border-radius:12px}
+  .modal{width:min(92%,440px);border-radius:20px;padding:22px 20px 18px}
+  .modal-title{font-size:18px;font-weight:700;margin-bottom:14px}
+  .modal-body{font-size:14px;line-height:1.7}
+  .form-field label{font-size:13px;margin-bottom:6px}
+  .form-field input,.form-field select{font-size:15px;padding:11px 12px;border-radius:10px}
+  .modal-primary,.modal-cancel{padding:12px;font-size:15px;font-weight:600}
+  .lic-card-row{font-size:13px;padding:9px 0}
+  .lic-card-row b{font-size:13.5px}
+  /* 「授权管理」标题一行显示，返回按钮不再挤占 */
+  .lic-mtitle{display:flex;align-items:center;gap:14px;white-space:nowrap;line-height:1.2}
+  .lic-back{font-size:14px;color:var(--brand-2);cursor:pointer;flex:none}
+  .lic-own{font-size:12.5px;line-height:1.65}
+  .lic-issued{font-size:13px}
+  .lic-row{padding:9px 0;font-size:13px}
+  .err-dlg{width:min(90%,380px)}
+  .err-dlg-msg{font-size:13.5px;line-height:1.65}
+  .pv-count{font-size:12.5px}
+  .gph-img{image-rendering:auto}
+</style>
+<!-- ===== v4.13 全面美化 + vivo Y7s 性能适配（仅改样式，不改结构/逻辑/功能） ===== -->
+<style id="uiPolish413">
+  /* 1) 「我的」页：仅隐藏指定条目右侧的小字，功能按钮与点击行为完全保留 */
+  #backupEntry .rv,
+  #importBackup .rv,
+  #syncEntry .rv,
+  #dcToggle .rv,
+  #exportExcel .rv,
+  #importExcel .rv,
+  #catalogEntry .rv{display:none!important}
+
+  /* 2) 配色 / 字体层级：深蓝工业风更沉稳，AMOLED 对比更清晰 */
+  :root{
+    --brand:#173a5b; --brand-2:#2379b6; --brand-3:#43a2da;
+    --bg:#f3f6f9; --card:#ffffff;
+    --txt:#16232f; --sub:#66788a; --line:#e7edf3;
+    --ok:#24876a; --warn:#bd7a26; --danger:#c5483a;
+    --steel:#56697b;
+    --shadow:0 2px 8px rgba(23,58,91,.07);
+    --shadow-lg:0 6px 16px rgba(23,58,91,.11);
+  }
+  body{font-size:15px;line-height:1.6;-webkit-font-smoothing:antialiased}
+  button,input,select,textarea{font-family:inherit}
+
+  /* 顶栏 */
+  .topbar{background:linear-gradient(120deg,#122c47 0%,#1b4a73 50%,#2c7ab2 100%);padding:calc(18px + env(safe-area-inset-top)) 20px 14px}
+  .topbar h1{font-size:20px;font-weight:700;letter-spacing:.5px}
+  .topbar .sub{font-size:12.5px;opacity:.82}
+
+  /* 区块标题：左侧蓝色标记 + 更清晰层级 */
+  .sec-title{font-size:14px;font-weight:700;color:#23445f;margin:18px 16px 10px;padding-left:10px;position:relative;letter-spacing:.3px}
+  .sec-title:before{content:"";position:absolute;left:0;top:3px;bottom:3px;width:3px;border-radius:2px;background:linear-gradient(180deg,var(--brand-3),var(--brand-2))}
+
+  /* 卡片：统一圆角、更轻投影（降低 GPU 合成负担） */
+  .card,.set-group,.opp,.search,.tabs,.stat,.board-cell{border-radius:16px}
+  .card,.set-group{border:1px solid rgba(23,58,91,.05)}
+  .card{padding:16px;margin:12px 16px}
+  .stat,.board-cell{box-shadow:var(--shadow)}
+
+  /* 「我的」页：头像区 + 设置行 */
+  .me-head{padding:28px 16px 22px;background:linear-gradient(135deg,#173a5b 0%,#245b8a 55%,#2f83bd 100%)}
+  .me-head .av{width:66px;height:66px;font-size:24px;background:rgba(255,255,255,.2);border:2px solid rgba(255,255,255,.35);margin-bottom:12px}
+  .me-head .t{font-size:18px;font-weight:700}
+  .me-head .s{font-size:11.5px;opacity:.85;line-height:1.6}
+  .set-group{margin:12px 16px;border-radius:16px;box-shadow:var(--shadow)}
+  .set-row{min-height:54px;padding:14px 16px;gap:13px}
+  .set-row .ic{width:34px;height:34px;border-radius:10px;background:linear-gradient(145deg,#eef4fa,#e3edf6)}
+  .set-row .ic svg{width:18px;height:18px;color:var(--brand-2)}
+  .set-row .lb{font-size:15px;font-weight:500;letter-spacing:.2px}
+  .row-open{font-size:12px;padding:5px 12px;border-radius:9px}
+
+  /* 底部导航：激活态更清晰，独立图层减少滚动重绘 */
+  .tabbar{transform:translateZ(0);-webkit-transform:translateZ(0);padding-top:8px}
+  .tab{font-size:11.5px;gap:4px}
+  .tab.on{color:var(--brand-2);font-weight:700}
+  .tab.on svg{stroke-width:2.2}
+
+  /* 主按钮 / 芯片：统一圆角与配色 */
+  .modal-primary,.lic-primary,.primary-btn,.file-op,.cat-kind-enter,.cat-section-enter{border-radius:12px}
+  .chip{border-radius:16px;font-size:12.5px;padding:7px 13px}
+  .chip.on{background:linear-gradient(135deg,var(--brand-2),var(--brand));border-color:var(--brand-2)}
+
+  /* 弹层：更轻阴影（原 0 18px 50px 过重） */
+  .modal{box-shadow:0 12px 32px rgba(16,34,55,.24)}
+  .pick-list{box-shadow:0 8px 20px rgba(23,58,91,.16)}
+
+  /* 列表文字：行高更舒展 */
+  .cust-body .nm{font-size:15.5px}
+  .cust-body .meta{font-size:12.5px}
+  .detail-head .nm{font-size:18px}
+  .item .v,.todo-body .t{font-size:14.5px}
+
+  /* ===== 3) 性能适配：合成层提升 / 减少重绘（不动 DOM 结构，安全） ===== */
+  .views{will-change:scroll-position}
+  .tabbar,.me-head,.topbar{backface-visibility:hidden;-webkit-backface-visibility:hidden}
+</style>
+  <link rel="stylesheet" href="gold-theme.css">
+<style id="uiPolish490">
+  /* v4.90 界面排版统一：字号层级 / 行距 / 间距 / 卡片与表单；不改 DOM 与业务逻辑 */
+  :root{
+    --fs-2xs:12px; --fs-xs:13px; --fs-sm:14px; --fs-base:15px;
+    --fs-md:16px; --fs-lg:17px; --fs-xl:19px; --fs-2xl:22px; --fs-3xl:25px;
+    --lh-tight:1.35; --lh-base:1.6; --lh-loose:1.75;
+    --sp-1:4px; --sp-2:8px; --sp-3:12px; --sp-4:16px; --sp-5:20px;
+  }
+  html,body{font-size:var(--fs-base);line-height:var(--lh-base)}
+  body{font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;-webkit-font-smoothing:antialiased}
+  button,input,select,textarea{font-family:inherit}
+
+  /* 文字层级：标题清楚、正文舒展、辅助信息不挤压 */
+  .topbar h1{font-size:var(--fs-xl);line-height:var(--lh-tight)}
+  .topbar .sub{font-size:var(--fs-xs)}
+  .hello .hi,.me-head .s,.lic-sub{font-size:var(--fs-xs);line-height:var(--lh-base)}
+  .hello .name,.me-head .t{font-size:var(--fs-2xl);line-height:var(--lh-tight)}
+  .stat .num,.board-cell .n{font-size:var(--fs-3xl);line-height:1.15}
+  .stat .lbl,.board-cell .l,.cust-body .meta,.file-meta,.opp .cust,.opp-row-cust{font-size:var(--fs-xs);line-height:var(--lh-base)}
+  .sec-title,.block-title,.group-title,.opp-section-title,.follow-box-title,.cat-group-block .block-title{font-size:var(--fs-md);line-height:var(--lh-tight)}
+  .cust-body .nm,.opp .nm,.contact-head .cn,.c-row-main .cn,.arch-cell .ac-name,.factory-cat-title{font-size:var(--fs-md)}
+  .detail-head .nm,.cat-subhead .nm,.arch-card-head{font-size:var(--fs-xl)}
+  .detail-head .meta,.intro-text,.tl-body .p,.eq-text,.cf-msg,.lic-own{font-size:var(--fs-base);line-height:var(--lh-loose)}
+  .kv .item .k,.cgrid .item .k,.form-field label,.field-hint,.hist-date,.tl-time,.arch-item-time,.follow-time{font-size:var(--fs-xs)}
+  .kv .item .v,.cgrid .item .v,.todo-body .t,.modal-item,.set-row .lb,.cat-kind-lb,.loc-opt .lo-lb{font-size:var(--fs-sm)}
+  .chip,.mtag,.badge,.stage,.tag{font-size:var(--fs-xs);line-height:var(--lh-tight)}
+  .foot-note,.muted,.tiny,.eq-hint,.ee-tip{font-size:var(--fs-xs)}
+
+  /* 卡片节奏：留白更均匀，长列表不拥挤 */
+  .card,.block,.set-group,.opp,.factory-cat,.follow-box,.arch-card,.contact-card,.cat-group-block{border-radius:16px}
+  .card,.block{padding:var(--sp-4)}
+  .sec-title{margin:var(--sp-4) var(--sp-4) var(--sp-2)}
+  .cust,.tl-item,.file-row,.c-row,.opp-row,.follow-row{padding-top:13px;padding-bottom:13px}
+  .contact-card{padding:var(--sp-3) var(--sp-4)}
+  .detail-head{padding:var(--sp-5) var(--sp-4)}
+  .stat-grid,.board-row{gap:var(--sp-3)}
+  .stat,.board-cell{padding:var(--sp-4) var(--sp-2)}
+
+  /* 表单与弹层：输入更舒适，按钮点按区域更稳 */
+  .form-field{margin-bottom:var(--sp-3)}
+  .form-field label{margin-bottom:var(--sp-2)}
+  .form-field input,.form-field select,.form-field textarea,.inline-sel,.modal-search input,.tag-input,.cu-pick-tools input,.ee-field{padding:10px 12px;line-height:var(--lh-base)}
+  .modal{padding:20px 18px 16px;border-radius:20px}
+  .modal-title{font-size:var(--fs-lg);line-height:var(--lh-tight)}
+  .modal-body{line-height:var(--lh-loose)}
+  .modal-primary,.modal-cancel,.btn,.op-btn,.file-op,.cat-kind-enter,.edit-link,.row-open{min-height:38px;line-height:1.35}
+  .modal-actions .modal-cancel,.modal-primary{padding:10px 12px;font-size:var(--fs-sm)}
+  .tab{font-size:var(--fs-xs)}
+  .tab svg{width:21px;height:21px}
+  .toast{font-size:var(--fs-sm)}
+  ::-webkit-scrollbar{width:9px;height:9px}
+  ::-webkit-scrollbar-thumb{background:rgba(154,115,24,.28);border-radius:8px}
+
+  /* 手机：输入框 16px 避免 iOS 自动放大；桌面：宽屏更紧凑专业 */
+  @media (max-width:899px){
+    .form-field input,.form-field select,.form-field textarea,.inline-sel,.modal-search input,.tag-input,.cu-pick-tools input,.ee-field{font-size:16px}
+    .card,.block{margin:var(--sp-3) var(--sp-4)}
+    .factory-cat{margin:var(--sp-3) var(--sp-4)}
+    .modal{max-width:min(94%,440px)}
+  }
+  @media (min-width:900px){
+    :root{--fs-base:15px;--fs-md:16px;--fs-lg:18px;--fs-xl:20px;--fs-2xl:23px;--fs-3xl:27px}
+    .form-field input,.form-field select,.form-field textarea,.inline-sel,.modal-search input,.ee-field{font-size:15px}
+    .desk-topbar .dt-title{font-size:var(--fs-lg)}
+    .desk-topbar .dt-status{font-size:var(--fs-xs)}
+    .desk-side .ds-item{font-size:var(--fs-sm);min-height:42px}
+    #view-home,#view-cust,#view-opp,#view-follow,#view-me,#view-archive,#view-catalog,#view-factory{padding:24px 30px 48px}
+    #factoryColumns{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:16px;align-items:start}
+    #factoryColumns .factory-cat{margin:0}
+    #homeFactory .factory-proj{padding:11px 0}
+    .modal{max-width:560px;padding:24px 26px 16px}
+    .modal-body{max-height:64vh}
+    .kv{gap:14px 30px}
+    .tl-time{width:132px}
+    .stat,.board-cell{padding:18px 10px}
+    .fab{width:46px;height:46px}
+  }
+
+  /* v4.94：设备编辑弹窗 —— 品牌/数量贴近两侧，中间型号列获得更多填写空间 */
+  .ee-head,.ee-row{display:grid;grid-template-columns:120px minmax(0,1fr) 48px 20px;gap:4px;align-items:center}
+  /* v5.10：编辑标签内容弹窗在手机端加宽，品牌/型号都有足够填写空间 */
+  @media (max-width:899px){ #equipEditModal .modal{max-width:min(98%,480px)} }
+  /* v4.94：新项目方框（卡片）内，时间显示在所在地区同一行的右侧 */
+  .factory-proj .fp-meta .fp-time{margin-left:auto;white-space:nowrap;color:var(--sub)}
+
+  /* v4.95：隐藏可见滚动条（保留触摸/鼠标滚动能力），把宽度还给内容 */
+  html,body,.views,.modal-body,.modal-scroll{scrollbar-width:none;-ms-overflow-style:none}
+  ::-webkit-scrollbar,::-webkit-scrollbar-thumb,::-webkit-scrollbar-track{width:0!important;height:0!important;display:none!important;background:transparent!important}
+  /* v4.95：手机端收紧两侧留白，让每排显示空间更宽、页面更饱满 */
+  @media (max-width:899px){
+    .card,.block,.opp,.set-group,.factory-cat,.arch-card,.contact-card,.board-cell,
+    .search,.sec-title,.stat-grid,.board-row,.tabs,.opp-group,.opp-section,.cat-group-block{
+      margin-left:12px;margin-right:12px
+    }
+    .card,.block,.opp,.set-group,.factory-cat,.arch-card,.opp-section,.cat-group-block{padding-left:12px;padding-right:12px}
+    .detail-head{padding-left:14px;padding-right:14px}
+  }
+  /* v4.96：辅助小字适度上调，整体字号层级更协调 */
+  .file-more,.pick-empty,.eq-item-empty,.eq-empty,.ee-tip,.eq-hint,.ee-head,.eq-item-no{font-size:12px}
+  .eq-item-row,.ee-act,.file-op,.catalog-del,.eq-card-edit{font-size:13px}
+  .eq-card-name,.form-field label #cuTypePick,.form-field label #cuIndustryPick{font-size:13px}
+  .tab svg{width:22px;height:22px}
+  /* v4.97：工作台第二排四个统计方框适度加宽——收紧两侧留白与格子间隙，文字保持单行 */
+  @media (max-width:899px){
+    .board-row{margin-left:8px;margin-right:8px;gap:6px}
+    .board-cell{margin-left:0;margin-right:0;padding:14px 4px;min-width:0}
+    .board-cell .n,.board-cell .l{white-space:nowrap;line-height:1.3}
+  }
+</style>
+
+<style id="syncPolish503">
+  /* v5.03：数据互通极简——主按钮 + 可折叠高级项，杜绝误触 */
+  #syncModal .modal{max-width:440px;padding:16px}
+  #syncModal .dc-hero{background:linear-gradient(135deg,#f8f3e8,#fdfbf5);border:1px solid #e6d9b8;border-radius:14px;padding:14px;margin-bottom:10px}
+  #syncModal .dc-hero-title{font-size:14px;font-weight:700;color:#8a6514;margin-bottom:8px}
+  #syncModal .dc-status{font-size:12px;line-height:1.65;color:var(--txt);background:rgba(255,255,255,.82);border-radius:10px;padding:9px 10px;min-height:36px;margin-bottom:10px}
+  #syncModal #dcOneKey{display:block;width:100%;height:46px;line-height:46px;margin:0;text-align:center;font-size:16px;font-weight:700;letter-spacing:.5px}
+  #syncModal .dc-links{display:flex;justify-content:center;gap:18px;margin-top:10px;flex-wrap:wrap}
+  #syncModal .dc-link{font-size:12px;color:#8a6514;text-decoration:underline;cursor:pointer;padding:4px 2px}
+  #syncModal .dc-note{font-size:11px;color:var(--sub);line-height:1.6;text-align:center;margin-top:8px}
+  #syncModal .dc-advanced{margin-top:10px;border:1px solid var(--line);border-radius:12px;padding:0 10px 8px;background:var(--card)}
+  #syncModal .dc-advanced>summary{list-style:none;font-size:12px;color:var(--sub);padding:10px 2px;cursor:pointer}
+  #syncModal .dc-advanced>summary::-webkit-details-marker{display:none}
+  #syncModal .dc-advanced>summary:after{content:' ⌄';float:right}
+  #syncModal .dc-advanced[open]>summary:after{content:' ⌃'}
+  #syncModal .dc-adv-actions{display:flex;gap:8px;margin:8px 0}
+  #syncModal .dc-adv-actions>div{flex:1;margin-top:0;text-align:center;font-size:12px;padding:8px 4px}
+  #syncModal #dcList{max-height:32vh}
+  #syncModal .dc-tools{margin-bottom:6px}
+  #syncModal .modal-actions{margin-top:10px}
+</style>
+<style id="factoryAreaFilter504">
+  .factory-area-filter{display:flex;align-items:center;gap:8px;margin:0 16px 4px;padding:7px 12px;background:var(--card);border:1px solid var(--line);border-radius:12px}
+  .factory-area-filter input{flex:1;min-width:0;border:0;outline:0;background:transparent;color:var(--txt);font-size:16px;line-height:1.3}
+  .factory-area-empty{margin:12px 16px;padding:22px 12px;text-align:center;font-size:13px;color:var(--sub)}
+  @media(min-width:900px){.factory-area-filter{margin:12px 0 2px}.factory-area-filter input{font-size:15px}.factory-area-empty{margin:12px 0}}
+</style>
+<style id="visitBox505">
+  .visit-head{display:flex;align-items:center;justify-content:space-between;margin-bottom:6px;font-size:13px;color:var(--txt)}
+  .visit-head-cnt{font-size:11px;color:var(--sub);font-weight:400;margin-left:6px}
+  .visit-box{border:1px solid var(--line);border-radius:12px;padding:8px 10px}
+  .visit-year-list{margin-top:8px;padding-top:8px;border-top:1px solid var(--line);display:flex;flex-direction:column;gap:6px}
+  .visit-year-cell{display:flex;align-items:center;justify-content:space-between;background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:7px 10px;cursor:pointer;font-size:12px;color:var(--txt)}
+  .visit-year-cell:active{opacity:.7}
+</style>
+<style id="uiPolish506">
+.cust .meta.cust-addr-row{display:flex;align-items:center;justify-content:space-between;gap:10px}
+.cust .meta.cust-addr-row .cust-last{color:var(--sub);font-size:11px;white-space:nowrap}
+.group-title,.opp-section-title,.sub-title,.factory-cat-head{display:grid!important;grid-template-columns:1fr auto 1fr;align-items:center;gap:8px}
+.group-title .cnt,.opp-section-title .cnt,.factory-cat-cnt,.sub-title .year-amt{grid-column:2;justify-self:center}
+.group-title .arch-link,.sub-title .arch-link,.factory-cat-enter{grid-column:3;justify-self:end}
+.factory-cat-title{grid-column:1}
+.search.opp-search{margin-top:10px}
+</style>
+<style id="uiPolish507">
+.factory-area-filter svg{width:16px;height:16px;flex:none;color:var(--sub)}
+.factory-cat-head{display:grid!important;grid-template-columns:1fr auto 1fr;align-items:center;gap:8px}
+.factory-cat-title{grid-column:1;min-width:0}
+.factory-cat-cnt{grid-column:2;justify-self:center}
+.factory-cat-enter{grid-column:3;justify-self:end}
+</style>
+<style id="uiPolish512">
+  /* v5.12：添加对话框 + 重要性标签 + 客户常规付款方式 */
+  #ctAddModal .modal{max-width:min(94%,420px)}
+  #ctAddModal .modal-item{font-size:15px;padding:14px 8px}
+  .imp-box{border:1px solid var(--line);border-radius:10px;background:#f7f9fb;padding:8px 10px;min-height:42px;box-sizing:border-box}
+  #ctImportanceVal{font-size:15px;color:var(--txt);cursor:pointer;user-select:none;-webkit-user-select:none}
+  #ctImportanceVal.ph{color:var(--sub)}
+  .imp-chips{display:flex;gap:8px;flex-wrap:wrap;margin-top:8px}
+  .cust-pay-box{border:1px solid #cddce8;border-radius:12px;padding:10px 12px;background:transparent}
+  .pay-two{display:flex;flex-direction:column;gap:8px}
+  .pay-line{display:flex;align-items:center;gap:10px;min-height:30px}
+  .pay-lb{flex:none;font-size:12px;color:var(--sub);min-width:88px}
+  .pay-val{flex:1;font-size:13px;color:var(--txt);border-bottom:1px dashed var(--brand-2);padding:3px 2px;cursor:pointer;word-break:break-all}
+  .pay-val.ph{color:var(--sub);border-bottom-color:var(--line)}
+  .pay-chips{flex:1;min-width:0;gap:6px;padding:0}
+  .pay-chips .chip{font-size:12px;padding:4px 9px;line-height:1.3}
+  .pay-panel{margin-top:8px;padding:8px;border:1px solid var(--line);border-radius:10px;background:#fcfcfa}
+  .pay-ratio-row{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:8px}
+  .pay-ratio-input,.pay-mix-input{width:100%;min-width:0;border:1px solid var(--line);border-radius:8px;padding:8px;font-size:14px;background:#fff;color:var(--txt);box-sizing:border-box;outline:none}
+  .pay-mix-row{margin-top:8px}
+</style>
+<link rel="stylesheet" href="dynamic-island.css">
+<script src="sync-config.js"></script>
+<script src="ios-native.js"></script>
+<script src="dynamic-island.js"></script>
+</head>
+<body>
+<div class="phone booting" id="phone">
+  <!-- 启动遮罩：初始化完成前盖住视图切换的中间态，避免闪现 -->
+  <div class="boot-mask" id="bootMask"></div>
+  <div class="views" id="views">
+    <!-- 视图：软件授权门禁（所有权归本人，未经授权不得使用） -->
+    <section class="view" id="view-license">
+      <div class="lic-wrap">
+        <div class="lic-logo">HF</div>
+        <div class="lic-title">鹿台</div>
+        <div class="lic-sub">个人授权版 · 所有权归本人</div>
+        <div class="lic-notice">本软件所有权永久归本人所有。<br>未经本人授权，任何人不得安装、复制或使用。</div>
+        <div class="lic-card">
+          <div class="lic-card-row"><span>本机设备码（可修改）</span><input id="licDevId" class="lic-dev-edit" placeholder="自动生成" autocomplete="off" autocapitalize="characters" value=""></div>
+          <div class="lic-card-row"><span>授权状态</span><b id="licCurStatus">未授权</b></div>
+        </div>
+        <div class="lic-field"><label>输入授权码</label><input id="licCodeInput" placeholder="HF-P-XXXX-XXXX-XXXX 或作者特别密码" autocomplete="off" autocapitalize="characters"></div>
+        <div class="lic-err" id="licErr"></div>
+        <div class="lic-primary" id="licActivate">激活授权</div>
+        <div class="lic-hint">普通用户：把上方「本机设备码」发给软件所有者，由所有者生成授权码后填入。<br>作者本人：只需在下方输入特别密码（身份证号），机器码可不填，任意设备均可获得永久授权（换新手机、重装均有效）。</div>
+        <div class="lic-author">
+          <div class="lic-author-t">作者证书</div>
+          <div class="lic-author-s">作者本人使用 · 任意设备输入特别密码（身份证号）即可永久授权，机器码可不填</div>
+          <div class="lic-field"><label>作者机器码（可不填）</label><input id="authorMachineInput" placeholder="可不填" autocomplete="off" autocapitalize="characters"></div>
+          <div class="lic-field"><label>作者特别密码</label><input id="authorCodeInput" placeholder="作者特别密码（身份证号）" autocomplete="off"></div>
+          <div class="lic-err" id="authorErr"></div>
+          <div class="lic-primary" id="authorActivate">使用作者证书激活</div>
+        </div>
+      </div>
+    </section>
+    <!-- 视图：密码锁 -->
+    <section class="view active" id="view-lock">
+      <div class="lock">
+        <div class="frame"></div>
+        <div class="inner">
+          <div class="brand">
+            <svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs><linearGradient id="goldSeal" x1="0" y1="0" x2="0.25" y2="1"><stop offset="0%" stop-color="#f7e9ad"/><stop offset="28%" stop-color="#d4ab3c"/><stop offset="50%" stop-color="#a97b18"/><stop offset="68%" stop-color="#f0d98a"/><stop offset="100%" stop-color="#8c6410"/></linearGradient></defs></svg>
+            <svg class="seal-glyph" viewBox="0 0 400 400" xmlns="http://www.w3.org/2000/svg"><g fill="url(#goldSeal)"><path d="m178.67 232.45c-6.17-.87-12.03-1.6-17.86-2.53-9.85-1.57-22.37-9.4-22.71-24.38-.16-6.93.3-13.92 3.58-19.92 1.93-3.54 5.86-6.31 9.42-8.58 4.31-2.75 9.16-4.67 14.55-4.38 2.63.14 3.64-1.52 3.43-3.83-.33-3.67-.8-7.34-1.43-10.98-.13-.74-1.12-1.74-1.86-1.89-3.81-.77-7.66-1.76-11.51-1.81-9.32-.12-18.56.85-27.3 4.39-1.56.63-3.07 2.15-3.91 3.65-4.04 7.28-4.71 15.26-4.39 23.42 1.88 48.8 0 97.59-.89 146.38-.2 11.09-2.88 22.13-4.54 33.18-.28 1.85-1.08 3.64-1.82 5.38-1.82 4.26-4.5 5.41-8.72 3.59-.78-.34-1.56-1.7-1.58-2.61-.22-7.57-.86-15.2-.23-22.71.91-10.91 3.08-21.71 4.12-32.62.68-7.11.34-14.31.39-21.48.19-24.85.51-49.7.46-74.56-.03-11.96-1.43-23.94-1-35.87.34-9.42 2.45-18.79 4-28.14.24-1.46 1.44-3.02 2.62-4.03 8.29-7.13 18.07-10.39 28.91-10.96 8.36-.44 16.7-1.2 25.21-1.83 0-6.96 0-13.63 0-20.64-6.84-.23-13.53-.46-20.22-.67-10.73-.34-21.47-.53-32.19-1.13-2.52-.14-5.29-1.2-7.31-2.69-1.23-.91-1.67-3.48-1.67-5.3 0-2.06 1.68-2.98 3.77-3.57 11.42-3.23 23.08-2.23 34.69-2.26 7.38-.02 14.76-.22 22.13-.38.63-.01 1.26-.34 1.87-.52.08-.44.19-.77.2-1.1.37-7.83.37-7.83-7.44-9.05-9.5-1.49-19.01-2.91-28.48-4.56-1.73-.3-3.63-1.21-4.89-2.42-4.78-4.57-7.17-10.46-8.27-16.88-1.77-10.4-1.64-20.66 1.97-30.78 1.34-3.75 4.36-2.17 6.66-2.9 2.16-.68 2.54 1.1 3.18 2.51 2.26 5.04 2.58 10.29 2.25 15.75-.3 4.88-.05 9.81.28 14.69.35 5.08 3.37 8.12 8.27 9.2 3.38.75 6.79 1.8 10.2 1.86 13.19.22 26.38.09 40.32.09.42-4.6 1.22-9.32 1.19-14.04-.03-6.03-.85-12.05-1.12-18.08-.34-7.52 1.37-14.62 4.85-21.26 6.17 1.08 10.04 5.29 10.04 12.35 0 7.47-1.07 14.93-1.51 22.4-.28 4.8-.38 9.62-.29 14.42.02.98 1.12 2.68 1.91 2.8 14.43 2.14 28.95 2.93 43.43.93 11.83-1.64 13.26-3.49 14.29-15.46.55-6.35.74-12.73 1.45-19.06.46-4.06 2.28-7.48 6.62-8.86 2.12-.68 3.36-.34 4.46 1.94 3.67 7.62 3.69 15.6 2.75 23.66-.5 4.32-1.73 8.54-2.38 12.85-1.31 8.72-7.28 13.29-14.89 15.42-6.15 1.72-12.72 1.96-19.12 2.74-1.75.21-3.55.03-5.55.03v13.07c5.56.82 11.24 1.78 16.96 2.47 5.22.62 10.47.95 15.71 1.4 8.51.74 13.72 5.62 16.15 14.61 1.98 7.34 1.41 14.6-1.48 21.32-1.18 2.74-4.79 4.92-7.77 6.32-7.69 3.61-16.04 3.54-24.36 3.26-4.81-.16-9.62-.22-14.43-.08-.82.02-2.12 1.13-2.32 1.95-1.18 4.87-2.1 9.8-3.18 15.08 6.57 1.14 12.93 2.25 19.3 3.33 6.83 1.16 13.76 1.94 20.48 3.56 5.9 1.42 10.23 5.67 13.24 10.74 8.19 13.82 7.03 27.96.52 42.04-.42.91-1.51 1.6-2.43 2.18-5.47 3.48-10.95 6.96-16.5 10.31-1.61.97-2 1.94-1.55 3.8 5.47 22.6 10.58 45.29 16.4 67.79 1.94 7.51 5.79 14.5 8.46 21.85 2.05 5.66 3.73 11.46 5.33 17.27.42 1.52.45 3.61-.29 4.88-.89 1.52-2.64 2.89-4.31 3.5-1.92.7-3.71-.02-5.05-2.12-12.03-18.7-18.98-39.43-24.03-60.85-3.69-15.67-6.79-31.47-10.16-47.21-.69-3.21-2.09-4.19-5.19-3.13-4.02 1.37-7.46 3.2-9.51 7.59-6.99 14.98-7.3 30.04-2.59 45.72 5.27 17.54 9.92 35.28 14.69 52.97.75 2.77.89 5.75 1 8.64.09 2.25-.71 4.2-3.35 4.69-3.14.58-7.24-.7-7.92-2.71-8.29-24.55-17.63-48.81-21.26-74.69-1.99-14.21-.28-27.88 5.97-40.88.34-.7.54-1.63 1.11-2.04 6.78-4.85 12.48-11.27 20.54-14.24 7.97-2.93 16.02-5.67 23.96-8.66 6.04-2.28 8.58-5.56 8.07-12-.46-5.72-2.01-11.37-3.29-17-.23-1.02-1.35-1.97-2.29-2.66-6.29-4.64-13.65-5.67-21.17-6.54-6.74-.79-13.4-2.32-20.11-3.37-1.23-.19-2.94-.07-3.82.65-5.15 4.22-11.15 5.89-17.57 6.79-12.09 1.69-23.54-1.45-35.05-4.31-7.46-1.85-17.49 2.2-21.44 8.87-2.86 4.82-2.54 10.1-.25 14.83 1.01 2.09 3.99 3.43 6.32 4.63 8.14 4.18 17.03 4.26 25.88 4.26 8.27 0 16.55-.27 24.82-.12 2.49.05 5.16.72 7.41 1.81 4.52 2.2 4.73 7.31.28 9.4-2.77 1.31-6.13 1.63-9.26 1.85-3.42.23-6.89-.21-10.34-.28-1.85-.04-2.92.9-3.03 2.82-.02.33-.22.64-.26.97-1.09 8.27-4.17 15.64-9.32 22.26-1.12 1.44-1.51 3.93-1.33 5.84 2.69 28.79 9.3 56.91 14.66 85.26.7 3.69.52 7.56.57 11.35.04 2.67-1.63 4.15-4.15 4.41-2.37.24-4.56.6-6.22-2.36-7.01-12.57-10.07-26.24-11.81-40.3-2.17-17.54-4.14-35.11-6.21-52.66-.06-.55-.2-1.08-.38-2.01-4.56.76-9.07 1.36-13.48 2.38-1.01.23-1.87 1.83-2.47 2.97-3.18 6.1-4.59 12.78-4.19 19.48.76 12.6 2.04 25.18 3.58 37.71 1.41 11.53 3.61 22.96 5.14 34.48.76 5.66-1.77 9.12-6.63 9.9-1.03.16-2.61-.42-3.28-1.21-3.84-4.56-4.83-10.21-5.61-15.89-1.96-14.18-4.07-28.34-5.82-42.55-2.05-16.72-1.48-33.3 4.14-49.39.5-1.44 1.65-2.92 2.9-3.8 6.59-4.59 13.78-7.72 21.82-8.95 7.48-1.14 11.15-5.9 12.36-15.31.19-1.42.18-2.87.3-4.85zm43.32-112.7c-13.71-.58-27.13-1.14-40.78-1.72.37 7.61.71 14.6 1.05 21.39h39.73c0-6.79 0-13.01 0-19.67zm-39.71 33.9c1.38 7.03 2.57 13.49 3.98 19.91.18.8 1.4 1.84 2.25 1.94 6.18.77 12.4 1.94 18.56 1.71 3.64-.14 8.76-1.6 10.45-4.24 3.1-4.82 4.82-10.85 3.82-16.95-.15-.92-1.87-2.16-2.95-2.26-3.33-.3-6.7-.11-10.06-.11-8.48 0-16.96 0-26.05 0zm54.71-13.51c9.93.26 19.64 1.52 29.22-.93 7.29-1.87 7.87-3.24 7.08-10.53-.37-3.39-1.83-5.43-4.92-6.24-4.3-1.12-8.61-2.41-13-2.89-6.03-.67-12.14-.65-18.38-.93zm-55.61-37.18h40.52c0-3.6 0-6.91 0-10.23-13.6 0-26.99 0-40.52 0z"/></g></svg>
+            <svg class="seal-glyph" viewBox="0 0 400 400" xmlns="http://www.w3.org/2000/svg"><g fill="url(#goldSeal)"><path d="m114.84 24.97c8.29 1.61 13.13 6.68 16.57 13.74 2.08 4.26 4.44 8.57 7.52 12.12 3.66 4.22 8.68 6.23 14.57 6.48 28.27 1.19 56.54 2.51 84.79 4.05 7.69.42 15.37 1.52 22.99 2.71 7.63 1.19 15.67 10.33 17.19 19.29 1.66 9.76 1.25 19.41-2.65 28.66-.6 1.41-1.74 2.89-3.04 3.67-14.99 9.09-31.46 12.31-48.8 12.21-21.15-.13-42.3-.18-63.44-.07-4.33.02-8.7.63-12.96 1.44-9.18 1.76-14.71 7.53-16.81 16.55-.7 3.03-1.44 6.18-1.34 9.26.47 15.64 1.22 31.28 1.82 46.91.26 6.82 4.19 10.96 10.14 13.11 4.26 1.55 8.79 2.55 13.29 3.2 17.86 2.58 35.85 3.45 53.88 3.14 15.44-.27 30.87-.72 46.01-4.28 6.71-1.58 9.88-4.97 10.52-11.87.62-6.67-.38-13.19-2.67-19.45-.45-1.22-1.94-2.38-3.23-2.91-8.58-3.54-17.65-5.28-26.83-5.36-22.59-.2-45.18.16-67.77.18-4 0-8.1-.15-11.98-1-2.01-.44-4.22-2.23-5.32-4.04-2.52-4.15-1.4-6.34 3.14-7.9 6.85-2.36 13.9-1.63 20.94-1.61 17.12.06 34.25-.14 51.37-.17 14.51-.03 28.79 1.69 42.59 6.38 1.59.54 3.24 1.55 4.33 2.8 12.72 14.6 11.68 35.9 3.1 50.91-.51.9-1.51 1.6-2.43 2.17-6.73 4.22-14.23 5.5-22.03 6.17-13.03 1.11-26 3.2-39.05 3.9-26.19 1.4-52.11-.38-77.05-9.47-1.68-.61-3.41-1.72-4.54-3.08-8.38-10.09-12.37-21.95-13-34.9-.72-14.79-.34-29.6 2.72-44.12 2.97-14.13 11.67-23.17 25.7-27.52 12.55-3.89 25.22-4.16 38.15-3.81 17.99.49 36 .62 53.98.25 8.26-.17 16.34-2.43 23.85-6.2 6.27-3.15 8.49-7.24 7.15-14.2-2.18-11.32-5.3-15.65-18.57-16.74-22.96-1.88-45.96-2.87-69.04-1.4-8.3.53-16.72-.71-25.07-1.38-12.39-1-21.74-7.48-29.48-16.78-4.88-5.86-9.88-11.62-11.19-19.53-.62-3.99.04-7.73 1.98-11.51z"/><path d="m266.69 292.88c.56-9.67 1.02-19.02 1.66-28.35.32-4.67.7-9.36 1.54-13.95.59-3.2 2.14-6.13 5.54-7.5 2.31-.93 3.94-.65 5.12 1.89 2.5 5.43 3.5 11.15 3.11 16.99-.61 9.25-1.99 18.46-2.48 27.71-.54 10.16-.65 20.35-.55 30.53.11 12.52-2.22 24.45-7.48 35.79-.67 1.44-1.88 2.69-3.03 3.84-1.01 1.02-2.4 1.67-3.42 2.69-8.58 8.53-19.56 10.69-30.96 11.75-25.28 2.36-50.48 1.51-75.66-1.62-8.91-1.11-17.84-1.65-25.79-6.36-1.31-.78-2.6-1.75-3.56-2.91-8.75-10.53-13.03-22.69-13.51-36.37-.76-21.45-1.77-42.9-2.7-64.34-.29-6.63 1-12.84 4.06-18.77 1.19-2.31 2.44-2.38 4.47-1.37 5.8 2.89 7.62 8.11 7.54 13.93-.09 6.69-1.07 13.37-1.34 20.07-.17 4.11.24 8.26.45 12.38.12 2.35 1.09 3.39 3.78 3.37 13.43-.09 26.86.09 40.29.15 19.25.09 38.5.14 57.74.23 10.29.05 20.59.15 30.88.22 1.2.01 2.4 0 4.3 0zm-134.46 14.78c-.11 2.22-.26 4.09-.29 5.97-.13 9.74-.5 19.55 3.09 28.84 2.21 5.72 4.8 11.21 11.46 13.53 8.62 3 17.33 5.55 26.47 5.45 15.32-.16 30.63-.72 45.94-1.25 8.37-.29 16.8-.4 25.09-1.47 11.23-1.45 16.6-6.9 19.15-17.86.13-.54.35-1.07.43-1.62 1.21-8.83 2.73-17.64 3.47-26.51.38-4.5-.81-5.07-5.33-5.07-41.75 0-83.51 0-125.26 0-1.31-.01-2.62-.01-4.22-.01z"/></g></svg>
+          </div>
+          <div class="rule"></div>
+          <div class="verse">
+            <div class="l1 gold">筑台以瞻远，聚策而明时。</div>
+            <div class="ln gold">纳四方之讯息，理百绪于寸楹。</div>
+            <div class="ln gold">层阶有序，经纬分明；</div>
+            <div class="ln gold">登高观势，行稳致远。</div>
+          </div>
+          <div class="dots" id="lockDots"><i></i><i></i><i></i><i></i><i></i><i></i></div>
+          <div class="hint gold">请输入 6 位数字密码进入</div>
+          <div class="keypad" id="keypad"></div>
+          <div class="lock-tip gold">数据仅保存在本机，不联网、不注册账号</div>
+        </div>
+      </div>
+    </section>
+    <!-- 视图：工作台 -->
+    <section class="view" id="view-home">
+      <div class="hello">
+        <div class="hi" id="helloHi">下午好</div>
+        <div class="name">鹿台</div>
+      </div>
+      <div class="stat-grid">
+        <div class="stat"><div class="num" id="statCust">0</div><div class="lbl">客户总数</div></div>
+        <div class="stat"><div class="num" id="statOpp">0</div><div class="lbl">在途商机</div></div>
+        <div class="stat"><div class="num" id="statAmt">0</div><div class="lbl">成交额(万)</div></div>
+      </div>
+      <div class="board-row" id="boardRow"></div>
+      <div id="homeResult" style="display:none"></div>
+      <div id="homeOverview">
+        <div class="sec-title">待跟进（含逾期） <span class="more" data-go="todo-all">全部</span></div>
+        <div class="card" id="todayList"></div>
+        <div class="sec-title">近期项目一览表 <span class="more" data-go="opp-all">全部</span></div>
+        <div class="card" id="homeOpp"></div>
+      </div>
+    </section>
+    <!-- 视图：新项目（工厂项目栏目） -->
+    <section class="view" id="view-factory">
+      <div class="sec-title">新项目 <span class="add" id="faAddCat">栏目增加</span></div>
+      <div class="search factory-area-filter" id="factoryAreaFilter"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><input id="factoryAreaInput" placeholder="输入省份 / 城市 / 区县，如 湖北省 武汉市" autocomplete="off"></div>
+      <div id="factoryColumns"></div>
+    </section>
+    <!-- 视图：栏目内全部工厂项目 -->
+    <section class="view" id="view-factory-category">
+      <div class="detail-head">
+        <div class="back" id="fcBack"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M15 18l-6-6 6-6"/></svg>返回新项目</div>
+        <div class="head-row"><div class="nm" id="fcTitle"></div></div>
+        <div class="meta">共 <span id="fcCount">0</span> 个项目</div>
+      </div>
+      <div class="card" id="fcList"></div>
+    </section>
+    <!-- 视图：工厂项目详情 -->
+    <section class="view" id="view-factory-detail">
+      <div class="detail-head">
+        <div class="back" id="fdBack"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M15 18l-6-6 6-6"/></svg>返回</div>
+        <div class="head-row"><div class="nm" id="fdName"></div><div class="edit-link" id="fdEditBtn">编辑</div></div>
+      </div>
+      <div class="kv card" id="fdKv"></div>
+      <div class="block">
+        <div class="block-title">归属栏目</div>
+        <div class="factory-detail-actions"><select class="fd-cat-select" id="fdCategory"></select></div>
+      </div>
+      <div class="fd-convert-bar"><div class="fd-convert-btn off" id="fdConvertBtn">一键转换</div></div>
+      <div class="del-cust-bar"><div class="del-cust-btn" id="fdDeleteBtn">删除此项目</div></div>
+    </section>
+    <!-- 视图：新建工厂项目 -->
+    <section class="view" id="view-factory-add">
+      <div class="detail-head">
+        <div class="back" id="fpBack"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M15 18l-6-6 6-6"/></svg>返回</div>
+        <div class="head-row"><div class="nm" id="fpTitleText">新工厂项目</div></div>
+      </div>
+      <div class="factory-add-form">
+        <div class="form-field"><label>项目名称</label><input id="fpName" placeholder="输入项目名称"></div>
+        <div class="form-field"><label>项目预算（万元）</label><input id="fpBudget" type="number" inputmode="decimal" step="0.1" placeholder="如 20"></div>
+        <div class="form-field"><label>公司名称</label><input id="fpCompany" placeholder="输入公司名称"></div>
+        <div class="form-field"><label>项目联系人</label><input id="fpContact" placeholder="输入项目联系人"></div>
+        <div class="form-field"><label>联系方式</label><input id="fpPhone" placeholder="输入联系电话 / 微信等"></div>
+        <div class="form-field"><label>所在地区</label>
+          <div class="region-row">
+            <select id="fpProvince"></select>
+            <select id="fpCity"></select>
+            <select id="fpDistrict"></select>
+          </div>
+        </div>
+        <div class="form-field"><label>详细地址</label><input id="fpDetail" placeholder="街道、门牌号等详细地址"></div>
+        <div class="form-field"><label>项目内容</label><textarea id="fpContent" rows="4" placeholder="填写项目内容，方框会随文字自动增大"></textarea></div>
+        <div class="form-field"><label>工厂性质</label><input id="fpNature" placeholder="如：自建工厂 / 租赁厂房"></div>
+        <div class="form-field"><label>项目时间</label><input id="fpTime" type="date"></div>
+        <div class="form-field"><label>项目归档<span class="add" id="fpArchiveBtn">＋ 选择栏目</span></label><div class="fp-archive-val" id="fpArchiveVal">未分类</div></div>
+        <div class="form-field"><label>是否现场核实</label><div class="chips" id="fpVerified" data-single="1"><span class="chip" data-v="已核实">已核实</span><span class="chip on" data-v="未核实">未核实</span></div></div>
+        <div class="verify-box" id="fpVerifyBox">
+          <div class="verify-title">核实结果</div>
+          <div class="form-field"><label>实际联系人</label><input id="fvContact" placeholder="输入实际联系人"></div>
+          <div class="form-field"><label>职务</label><input id="fvPosition" placeholder="输入职务"></div>
+          <div class="form-field"><label>联系电话</label><input id="fvPhone" placeholder="输入联系电话"></div>
+          <div class="form-field"><label>是否拥有采购权</label><div class="chips" id="fvPurchase" data-single="1"><span class="chip" data-v="有">有</span><span class="chip" data-v="无">无</span><span class="chip on" data-v="待确认">待确认</span></div></div>
+          <div class="form-field"><label>计划投产时间</label><input id="fvProdTime" type="date"></div>
+          <div class="form-field"><label>产品信息</label><textarea id="fvProduct" rows="3" placeholder="填写产品信息，方框会随文字自动增大"></textarea></div>
+          <div class="form-field"><label>计划生产设备种类<span class="add fp-equip-pick" data-kind="prod">＋ 选择标签</span></label><div class="chips wrap chip-box" id="fvProdEquipTags"></div></div>
+          <div class="form-field"><label>计划检测设备种类<span class="add fp-equip-pick" data-kind="inspect">＋ 选择标签</span></label><div class="chips wrap chip-box" id="fvInspectEquipTags"></div></div>
+        </div>
+      </div>
+      <div class="modal-actions" style="margin:8px 16px 24px"><div class="modal-cancel" id="fpCancel">取消</div><div class="modal-primary" id="fpSave">保存</div></div>
+    </section>
+    <!-- 视图：客户 -->
+    <section class="view" id="view-cust">
+      <div class="search">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+        <input id="custSearch" placeholder="搜索公司 / 联系人 / 地区 / 行业">
+      </div>
+      <div class="card" id="custListCard">
+        <div class="cust-list-head">
+          <span class="arch-link" id="custEnter">进入</span>
+        </div>
+        <div id="custList"></div>
+      </div>
+    </section>
+    <!-- 视图：客户详情 -->
+    <section class="view" id="view-detail">
+      <div class="detail-head">
+        <div class="head-row">
+          <div class="back" id="detailBack"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M15 18l-6-6 6-6"/></svg>返回</div>
+          <div class="head-actions">
+            <div class="edit-link" id="editCustBtn">编辑资料</div>
+          </div>
+        </div>
+        <div class="nm" id="dName"></div>
+        <div class="meta" id="dMeta"></div>
+      </div>
+      <div class="kv card" id="dKv"></div>
+      <div class="block">
+        <div class="block-title">联系人 <span class="add" id="addContactBtn">+ 添加联系人</span></div>
+        <div class="c-row-main c-line c-col-head"><span class="cl-name">姓名</span><span class="cl-role">职务</span><span class="cl-phone">联系电话</span></div>
+        <div id="contactList"></div>
+      </div>
+      <div class="block">
+        <div class="block-title">产品（图片展示）</div>
+        <div class="eq-text" id="prodText"></div>
+        <div class="gallery" id="prodGallery"></div>
+      </div>
+      <div class="block">
+        <div class="block-title">现有生产设备<span class="add equip-pick" data-kind="prod">＋ 选择标签</span></div>
+        <div class="equip-rows" id="prodEquipRows"></div>
+      </div>
+      <div class="block">
+        <div class="block-title">现有检测设备<span class="add equip-pick" data-kind="inspect">＋ 选择标签</span></div>
+        <div class="equip-rows" id="inspectEquipRows"></div>
+      </div>
+      <div class="tabs">
+        <div class="tabt on" data-dtab="follow">跟进</div>
+        <div class="tabt" data-dtab="quote">报价单</div>
+        <div class="tabt" data-dtab="file">方案</div>
+        <div class="tabt" data-dtab="contract">合同</div>
+      </div>
+      <div class="tl" id="dBody"></div>
+      <div class="del-cust-bar"><div class="del-cust-btn" id="delCustBtn">删除此客户</div></div>
+    </section>
+    <!-- 视图：需求项目详情 -->
+    <section class="view" id="view-need-detail">
+      <div class="detail-head">
+        <div class="head-row">
+          <div class="back" id="needDetailBack"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M15 18l-6-6 6-6"/></svg>返回</div>
+          <div class="head-actions"><div class="edit-link" id="needDetailEdit">编辑</div></div>
+        </div>
+        <div class="nm" id="ndTitle">需求详情</div>
+        <div class="meta" id="ndMeta"></div>
+      </div>
+      <div class="kv card" id="ndKv"></div>
+      <div class="block">
+        <div class="block-title">补充说明</div>
+        <div class="eq-text" id="ndIntro"></div>
+      </div>
+      <div class="set-group">
+        <div class="set-row danger" id="ndDelete">
+          <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 6h18"/><path d="M8 6V4h8v2"/><path d="M19 6l-1 14H6L5 6"/><path d="M10 11v6M14 11v6"/></svg></div>
+          <div class="lb">删除此需求记录</div>
+        </div>
+      </div>
+    </section>
+    <!-- 视图：联系人详情 -->
+    <section class="view" id="view-contact">
+      <div class="detail-head">
+        <div class="back" id="contactBack"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M15 18l-6-6 6-6"/></svg>返回客户详情</div>
+        <div class="head-row">
+          <div class="nm" id="ctName"></div>
+          <div class="head-actions"><div class="edit-link" id="ctEditBtn">编辑</div></div>
+        </div>
+        <div class="meta" id="ctRole"></div>
+      </div>
+      <div class="kv card" id="ctKv"></div>
+      <div class="block">
+        <div class="block-title">名片照片（正反面）</div>
+        <div class="cards-ph" id="ctCards"></div>
+      </div>
+      <!-- v3.85：之前所在公司（只读）。内容只由联系人转移自动生成，不可编辑 -->
+      <div class="block prev-co-block">
+        <div class="block-title">之前所在公司</div>
+        <div class="prev-co-list" id="ctPrevCo"></div>
+      </div>
+      <div class="set-group">
+        <div class="set-row" id="ctTransfer">
+          <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M17 3l4 4-4 4"/><path d="M21 7H8"/><path d="M7 21l-4-4 4-4"/><path d="M3 17h13"/></svg></div>
+          <div class="lb">转移到其他公司</div><div class="rv">跳槽 / 离职后使用</div>
+        </div>
+        <div class="set-row danger" id="ctDelete">
+          <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 6h18"/><path d="M8 6V4h8v2"/><path d="M19 6l-1 14H6L5 6"/><path d="M10 11v6M14 11v6"/></svg></div>
+          <div class="lb">删除联系人</div>
+        </div>
+      </div>
+    </section>
+    <!-- 视图：商机报价 -->
+    <section class="view" id="view-opp">
+      <div class="sec-title">商机计划</div>
+      <div class="search opp-search"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><input id="oppAreaSearch" placeholder="搜索客户地区，如 湖北省 武汉市" autocomplete="off"></div>
+      <div id="oppList"></div>
+    </section>
+    <!-- 视图：商机项目详情 -->
+    <section class="view" id="view-opp-detail">
+      <div class="detail-head">
+        <div class="back" id="oppBack"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M15 18l-6-6 6-6"/></svg>返回商机</div>
+        <div class="head-row"><div class="nm" id="odName"></div><div class="edit-link edit-red" id="odEditBtn">编辑</div></div>
+        <div class="meta" id="odCust"></div>
+      </div>
+      <div class="kv card" id="odKv"></div>
+      <div class="block">
+        <div class="block-title">竞争对手及方案</div>
+        <div id="odComp"></div>
+      </div>
+      <div class="block">
+        <div class="block-title">针对该项目做的工作</div>
+        <div class="eq-text" id="odWork"></div>
+      </div>
+      <div class="block">
+        <div class="block-title">图纸</div>
+        <div class="eq-text" id="odDrawingText"></div>
+        <div class="gallery" id="odDrawingGallery"></div>
+      </div>
+      <div class="block" id="odPayBlock">
+        <div class="block-title">付款进度</div>
+        <div id="odPayBox" class="od-pay-box"></div>
+      </div>
+      <div class="block" id="odSummaryBlock">
+        <div class="block-title">项目总结 <span class="add" id="odSummaryEdit">编辑</span></div>
+        <div class="eq-text" id="odSummary"></div>
+        <textarea id="odSummaryInput" rows="6" style="display:none;width:100%;min-height:150px;resize:vertical;box-sizing:border-box;border:1px solid var(--line);border-radius:10px;padding:10px;font-size:16px;line-height:1.6;background:#f7f9fb;color:var(--txt);outline:none"></textarea>
+      </div>
+      <div class="set-group">
+        <div class="set-row" id="odTransfer">
+          <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M17 3l4 4-4 4"/><path d="M21 7H8"/><path d="M7 21l-4-4 4-4"/><path d="M3 17h13"/></svg></div>
+          <div class="lb">设置项目最终放置 / 结果</div>
+        </div>
+        <div class="set-row danger" id="odDelete">
+          <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 6h18"/><path d="M8 6V4h8v2"/><path d="M19 6l-1 14H6L5 6"/><path d="M10 11v6M14 11v6"/></svg></div>
+          <div class="lb">删除项目</div>
+        </div>
+      </div>
+    </section>
+    <!-- 视图：商机全量列表 -->
+    <section class="view" id="view-opp-list">
+      <div class="detail-head">
+        <div class="back" id="olBack"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M15 18l-6-6 6-6"/></svg>返回商机</div>
+        <div class="nm" id="olTitle"></div>
+      </div>
+      <div id="olBody"></div>
+    </section>
+    <!-- 视图：跟进记录 -->
+    <section class="view" id="view-follow">
+      <div class="sec-title">全部跟进记录</div>
+      <div class="card" id="followList"></div>
+    </section>
+    <!-- 视图：跟进记录编辑 -->
+    <section class="view" id="view-follow-edit">
+      <div class="detail-head">
+        <div class="back" id="feBack"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M15 18l-6-6 6-6"/></svg>返回跟进</div>
+        <div class="head-row"><div class="nm">拜访记录</div><div class="head-actions"><div class="edit-link" id="feEditBtn">修改</div></div></div>
+        <div class="meta" id="feMeta"></div>
+      </div>
+      <div class="card">
+        <div class="form-field"><label>拜访时间（不可修改）</label><div id="feTime" style="font-size:14px"></div></div>
+        <div class="form-field"><label>拜访对象（可多选）</label><div class="chips wrap" id="feContact"></div></div>
+        <div class="form-field"><label>跟进方式</label><div class="chips wrap" id="feTags"></div></div>
+        <div class="form-field"><label>拜访内容</label><textarea id="feText" rows="4"></textarea></div>
+        <div class="form-field"><label>下次跟进日期</label><input id="feNext" type="date"></div>
+        <div class="modal-actions">
+          <div class="modal-cancel" id="feCancel">取消</div>
+          <div class="modal-primary" id="feSave">保存修改</div>
+        </div>
+        <div class="modal-danger-link" id="feDelete">删除这条拜访记录</div>
+      </div>
+    </section>
+    <!-- 视图：全部近期项目（工作台「近期项目一览表」点「全部」进入） -->
+    <section class="view" id="view-opp-all">
+      <div class="detail-head">
+        <div class="back" id="oppAllBack"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M15 18l-6-6 6-6"/></svg>返回</div>
+        <div class="nm">近期项目（全部）</div>
+      </div>
+      <div class="card" id="oppAllList"></div>
+    </section>
+    <!-- 视图：全部待跟进（近一个月拜访计划） -->
+    <section class="view" id="view-todo-all">
+      <div class="detail-head">
+        <div class="back" id="todoAllBack"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M15 18l-6-6 6-6"/></svg>返回</div>
+        <div class="nm">待跟进（近一个月）</div>
+      </div>
+      <div class="card" id="todoAllList"></div>
+    </section>
+    <!-- 视图：拜访记录归档 -->
+    <section class="view" id="view-archive">
+      <div class="detail-head">
+        <div class="back" id="archBack"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M15 18l-6-6 6-6"/></svg>返回</div>
+        <div class="nm" id="archiveTitle">全部拜访记录</div>
+      </div>
+      <div class="card" id="archiveBody"></div>
+    </section>
+    <!-- 视图：我的 -->
+    <section class="view" id="view-me">
+      <div class="me-head">
+        <div class="av" id="meAvatar">经</div>
+        <div class="t" id="meName">经理</div>
+        <div class="s">个人授权版 · 所有权归本人 · 未经授权不得使用</div>
+      </div>
+      <div class="sec-title" style="margin-top:14px">账号与安全</div>
+      <div class="set-group">
+        <div class="set-row" id="nameEntry">
+          <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="8" r="3.5"/><path d="M5 20a7 7 0 0 1 14 0"/></svg></div>
+          <div class="lb">我的昵称</div><div class="rv" id="nameEntryRv">点击设置</div>
+        </div>
+        <div class="set-row" id="pwdEntry">
+          <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg></div>
+          <div class="lb">应用进入密码</div><div class="rv" id="pwdEntryRv">6 位数字</div>
+        </div>
+        <div class="set-row" id="licenseEntry">
+          <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 3 4 6v6c0 5 3.4 8.4 8 9 4.6-.6 8-4 8-9V6z"/><path d="m9 12 2 2 4-4"/></svg></div>
+          <div class="lb">授权管理</div><div class="rv" id="licenseEntryRv">未授权</div>
+        </div>
+      </div>
+      <div class="sec-title">备份与恢复</div>
+      <div class="set-group">
+        <div class="set-row" id="backupEntry">
+          <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 3v12m0 0 4-4m-4 4-4-4"/><path d="M4 17v2a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-2"/></svg></div>
+          <div class="lb">备份数据</div><div class="rv">导出到固定位置</div>
+        </div>
+        <div class="set-row" id="importBackup">
+          <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 3v12m0 0 4-4m-4 4-4-4"/><path d="M4 17v2a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-2"/></svg></div>
+          <div class="lb">从备份恢复</div><div class="rv">安卓 ↔ iOS</div>
+        </div>
+        <div class="set-row" id="syncEntry">
+          <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M21 12a9 9 0 1 1-2.64-6.36"/><path d="M21 3v6h-6"/></svg></div>
+          <div class="lb">数据互通中心</div><div class="rv" id="syncEntryRv">同 WiFi · 选择性互补</div>
+        </div>
+      </div>
+      <div class="sec-title">Excel 表格</div>
+      <div class="set-group">
+        <div class="set-row" id="exportExcel">
+          <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 15V3m0 0L8 7m4-4 4 4"/><path d="M4 17v2a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-2"/></svg></div>
+          <div class="lb">导出 Excel 表格</div><div class="rv">WPS 可打开 .xlsx</div><div class="row-open" data-open>打开</div>
+        </div>
+        <div class="set-row" id="importExcel">
+          <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 3v12m0 0 4-4m-4 4-4-4"/><path d="M4 17v2a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-2"/></svg></div>
+          <div class="lb">从 Excel 批量导入</div><div class="rv">.xlsx / .xls</div>
+        </div>
+        <input type="file" id="importFile" accept="*/*" style="display:none">
+        <input type="file" id="importExcelFile" accept=".xlsx,.xls,application/vnd.ms-excel,application/vnd.openxmlformats-officedocument.spreadsheetml.sheet" style="display:none">
+      </div>
+      <div class="sec-title">其他</div>
+      <div class="set-group">
+        <div class="set-row" id="catalogEntry">
+          <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></svg></div>
+          <div class="lb">产品目录</div><div class="rv">数控车床 / 检测设备</div>
+        </div>
+        <div class="set-row" id="templateEntry">
+          <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M7 3h7l5 5v13H7z"/><path d="M14 3v5h5M9 13h6M9 17h6"/></svg></div>
+          <div class="lb">模板</div><div class="rv" id="templateCount">0 个附件</div>
+        </div>
+        <div class="set-row" id="invoiceEntry">
+          <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M6 2h12v20l-3-2-3 2-3-2-3 2z"/><path d="M9 7h6M9 11h6M9 15h4"/></svg></div>
+          <div class="lb">发票</div><div class="rv" id="invoiceEntryCount">0 张发票</div>
+        </div>
+        <div class="set-row" id="aboutEntry">
+          <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="9"/><path d="M12 11v5m0-8h.01"/></svg></div>
+          <div class="lb">关于</div><div class="rv">版本 5.25 正式版</div>
+        </div>
+      </div>
+    </section>
+    <!-- 视图：产品目录 -->
+    <section class="view" id="view-catalog">
+      <div class="detail-head">
+        <div class="back" id="catalogBack"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M15 18l-6-6 6-6"/></svg>返回我的</div>
+        <div class="nm">产品目录</div>
+      </div>
+      <div id="catalogBody"></div>
+    </section>
+    <!-- 视图：模板（附件样式与「合同」一致） -->
+    <section class="view" id="view-template">
+      <div class="detail-head">
+        <div class="back" id="templateBack"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M15 18l-6-6 6-6"/></svg>返回我的</div>
+        <div class="nm">模板</div>
+      </div>
+      <div class="card" id="templateBody"></div>
+    </section>
+    <!-- 视图：发票（附件样式与「模板」一致，额外：每张显示上传时间 + 一键清空） -->
+    <section class="view" id="view-invoice">
+      <div class="detail-head">
+        <div class="back" id="invoiceBack"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M15 18l-6-6 6-6"/></svg>返回我的</div>
+        <div class="nm">发票</div>
+      </div>
+      <div class="inv-bar">
+        <div class="inv-stat" id="invoiceCount">0 张发票</div>
+        <div class="inv-clear" id="invoiceClear">清空全部</div>
+      </div>
+      <div class="card" id="invoiceBody"></div>
+    </section>
+
+  </div>
+
+  <!-- 底部导航 -->
+  <nav class="tabbar" id="tabbar" style="display:none">
+    <button class="tab" data-go="home"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 10.5 12 3l9 7.5"/><path d="M5 9.5V21h14V9.5"/></svg>工作台</button>
+    <button class="tab" data-go="cust"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M16 19a4 4 0 0 0-8 0"/><circle cx="12" cy="8" r="3.5"/><path d="M3 20a7 7 0 0 1 14 0"/></svg>客户</button>
+    <button class="tab" data-go="opp"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 17l6-6 4 4 8-8"/><path d="M15 7h6v6"/></svg>商机</button>
+    <div class="fab-slot"><div class="fab" id="fab">
+      <svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2"><path d="M12 5v14M5 12h14"/></svg>
+    </div></div>
+    <button class="tab" data-go="factory"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 21V9l6 3V9l6 3V5h6v16z"/><path d="M7 17h2m4 0h2"/></svg>新项目</button>
+    <button class="tab" data-go="follow"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M8 3v4m8-4v4M3 10h18"/></svg>跟进</button>
+    <button class="tab" data-go="me"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="8" r="3.5"/><path d="M5 20a7 7 0 0 1 14 0"/></svg>我的</button>
+  </nav>
+  <!-- 转移联系人弹层 -->
+  <div class="modal-mask" id="transferModal">
+    <div class="modal">
+      <div class="modal-head"><div class="modal-title">转移到哪家公司？</div><div class="modal-back" id="transferBack">返回</div></div>
+      <div class="modal-search"><input id="transferSearch" placeholder="搜索公司名称 / 联系人 / 地区"></div>
+      <div id="transferTargets"></div>
+      <div class="modal-cancel" id="transferCancel">取消</div>
+    </div>
+  </div>
+  <!-- 通用确认对话框（删除 / 转移等二次确认） -->
+  <div class="modal-mask" id="confirmModal">
+    <div class="modal">
+      <div class="modal-title" id="cfTitle">确认操作</div>
+      <div class="cf-msg" id="cfMsg"></div>
+      <div class="modal-actions">
+        <div class="modal-cancel" id="cfCancel">取消</div>
+        <div class="modal-primary" id="cfOk">确认</div>
+      </div>
+    </div>
+  </div>
+  <!-- 附件操作弹层：点击任意附件整行后弹出（打开 / 转发 / 下载 / 删除） -->
+  <div class="modal-mask" id="fileActionModal">
+    <div class="modal">
+      <div class="modal-title">附件操作</div>
+      <div class="fa-name" id="faName"></div>
+      <div class="fa-list">
+        <div class="fa-item" data-fa="open">打开</div>
+        <div class="fa-item" data-fa="share">转发</div>
+        <div class="fa-item" data-fa="dl">下载</div>
+        <div class="fa-item danger" data-fa="del">删除</div>
+      </div>
+      <div class="modal-actions">
+        <div class="modal-cancel" id="faCancel">取消</div>
+      </div>
+    </div>
+  </div>
+  <!-- 通用输入弹层（替代原生 prompt，安卓 WebView 不支持） -->
+  <div class="modal-mask" id="promptModal">
+    <div class="modal">
+      <div class="modal-title" id="ppTitle">请输入</div>
+      <div class="form-field"><label id="ppLabel"></label><input id="ppInput" placeholder="" autocomplete="off"></div>
+      <div class="modal-actions">
+        <div class="modal-cancel" id="ppCancel">取消</div>
+        <div class="modal-primary" id="ppOk">确定</div>
+      </div>
+    </div>
+  </div>
+  <!-- 文件选择引导层：系统文件列表无法由网页改按钮，这里提供明确的「返回」入口 -->
+  <div class="modal-mask" id="fileGuide">
+    <div class="modal">
+      <div class="modal-title" id="fgTitle">选择文件</div>
+      <div class="cf-msg" id="fgMsg"></div>
+      <div class="modal-actions">
+        <div class="modal-cancel" id="fgCancel">返回</div>
+        <div class="modal-primary" id="fgOpen">打开文件夹</div>
+      </div>
+    </div>
+  </div>
+  <!-- 备份保存位置（固定地址，不可更改） -->
+  <div class="modal-mask" id="locModal">
+    <div class="modal">
+      <div class="modal-title">备份保存位置</div>
+      <div class="loc-fixed">
+        <div class="loc-path-box">
+          <div class="loc-path-cap"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 7a2 2 0 0 1 2-2h4l2 2h8a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/></svg>保存地址（固定，不可更改）</div>
+          <div class="loc-path-val" id="locPathVal"></div>
+          <div class="loc-path-file" id="locPathFile"></div>
+        </div>
+        <div class="loc-open-box" id="locOpenBtn">
+          <div class="lo-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 7a2 2 0 0 1 2-2h4l2 2h8a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/></svg></div>
+          <div class="lo-lb">打开</div>
+          <div class="lo-arrow">›</div>
+        </div>
+        <div class="loc-open-box" id="locShareBtn">
+          <div class="lo-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 3v12m0-12 4 4m-4-4-4 4"/><path d="M5 13v6a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-6"/></svg></div>
+          <div class="lo-lb">发送备份到微信 / 其他应用</div>
+          <div class="lo-arrow">›</div>
+        </div>
+      </div>
+      <div class="modal-cancel" id="locCancel">关闭</div>
+    </div>
+  </div>
+  <!-- 备份文件夹视图（打开保存位置所在文件夹） -->
+  <div class="modal-mask" id="exportsModal">
+    <div class="modal">
+      <div class="modal-title">备份文件夹</div>
+      <div class="folder-path-bar" id="folderPathBar"></div>
+      <div id="exportsList"></div>
+      <div class="modal-cancel" id="exportsClose">关闭</div>
+    </div>
+  </div>
+  <!-- 新增跟进记录弹层 -->
+  <div class="modal-mask" id="followModal">
+    <div class="modal">
+      <div class="modal-title">新增跟进 / 拜访记录</div>
+      <div class="form-field" id="fCustWrap" style="display:none">
+        <label>选择客户</label>
+        <select id="fCust"></select>
+      </div>
+      <div class="form-field">
+        <label>拜访对象（可多选）</label>
+        <div class="chips wrap" id="fContact"></div>
+      </div>
+      <div class="form-field">
+        <label>跟进方式</label>
+        <div class="chips wrap" id="fTags"></div>
+      </div>
+      <div class="form-field">
+        <label>跟进内容 <span class="chip chip-add voice-chip" id="fVoiceBtn">语音速记拜访</span></label>
+        <textarea id="fText" rows="3" placeholder="记录本次沟通要点、客户反馈、下一步计划…"></textarea>
+      </div>
+      <div class="form-field">
+        <label>下次跟进日期（可选）</label>
+        <input type="date" id="fNext">
+      </div>
+      <div class="modal-actions">
+        <div class="modal-cancel" id="fCancel">取消</div>
+        <div class="modal-primary" id="fSave">保存</div>
+      </div>
+    </div>
+  </div>
+  <!-- 商机转移分组弹层 -->
+  <div class="modal-mask" id="oppTransferModal">
+    <div class="modal">
+      <div class="modal-title">设置项目最终放置 / 结果</div>
+      <div id="oppTransferTargets"></div>
+      <div class="modal-cancel" id="oppTransferCancel">取消</div>
+    </div>
+  </div>
+  <!-- 悬浮 + 菜单 -->
+  <div class="modal-mask" id="fabMenu">
+    <div class="modal">
+      <div class="modal-item" id="fabNewCust">新增客户</div>
+      <div class="modal-item" id="fabNewOpp">新增商机项目</div>
+      <div class="modal-item" id="fabNewFactory">新建工厂项目</div>
+      <div class="modal-cancel" id="fabMenuCancel">取消</div>
+    </div>
+  </div>
+  <!-- 新增客户弹层 -->
+  <div class="modal-mask" id="custModal">
+    <div class="modal">
+      <div class="modal-title" id="custModalTitle">新增客户</div>
+      <div class="modal-body">
+      <div class="form-field"><label>公司名称</label><input id="cuName" placeholder="客户 / 公司全称"></div>
+      <div class="form-field"><label>客户类型（可多选）<span class="add" id="cuTypePick">＋ 选择标签</span></label>
+        <div class="chips wrap chip-box" id="cuTypesShown"></div>
+      </div>
+      <div class="form-field"><label>所属行业（可多选）<span class="add" id="cuIndustryPick">＋ 选择标签</span></label>
+        <div class="chips wrap chip-box" id="cuIndustriesShown"></div>
+      </div>
+      <div class="form-field"><label>客户价值</label><div class="chips wrap chip-box" id="cuValue"></div></div>
+      <div class="form-field"><label>所在地区</label>
+        <div class="region-row">
+          <select id="cuProvince"></select>
+          <select id="cuCity"></select>
+          <select id="cuDistrict"></select>
+        </div>
+      </div>
+      <div class="form-field"><label>详细地址</label><input id="cuAddress" placeholder="街道、门牌号等详细地址"></div>
+      <div class="form-field"><label>上游企业</label><input id="cuUpstream"></div>
+      <div class="form-field"><label>下游供应商</label><input id="cuDownstream"></div>
+      <div class="form-field"><label>公司网址</label><input id="cuWebsite"></div>
+      <div class="form-field"><label>产品信息</label><textarea id="cuProductInfo" rows="2"></textarea></div>
+      <div class="form-field"><label>公司介绍</label><textarea id="cuIntro" rows="2"></textarea></div>
+      </div>
+      <div class="modal-actions"><div class="modal-cancel" id="cuCancel">取消</div><div class="modal-primary" id="cuSave">保存</div></div>
+    </div>
+  </div>
+  <!-- 新增联系人弹层 -->
+  <div class="modal-mask" id="contactModal">
+    <div class="modal">
+      <div class="modal-title" id="contactModalTitle">新增联系人</div>
+      <div class="modal-body">
+      <div class="form-field"><label>添加</label><div class="chip chip-add ct-add-btn" id="ctAddBtn">＋ 从通讯录 / 名片识别添加</div><div id="ctImportBtn" style="display:none"></div><div id="ctOcrBtn" style="display:none"></div></div>
+      <div class="form-field"><label>姓名</label><input id="ctNameInput" placeholder="联系人姓名"></div>
+      <div class="form-field"><label>职务</label><input id="ctRoleInput"></div>
+      <div class="form-field"><label>电话（可添加多个号码）</label><div id="ctPhones" class="ct-phones"></div><div class="ct-phone-add" id="ctPhoneAdd">＋ 添加号码</div></div>
+      <div class="form-field"><label>邮箱</label><input id="ctEmail"></div>
+      <div class="form-field"><label>重要性</label><div class="imp-box" id="ctImportanceBox"><div id="ctImportanceVal" class="ph">点击选择重要性</div><div class="imp-chips" id="ctImportanceChips"></div></div></div>
+      <div class="form-field"><label>和我的关系</label><div class="chips wrap" id="ctRelation"></div></div>
+      <div class="form-field"><label>在职状态</label><div class="chips wrap" id="ctStatus"></div></div>
+      <div class="form-field"><label>人物性格</label><div class="chips wrap" id="ctPersonality"></div></div>
+      </div>
+      <div class="modal-actions"><div class="modal-cancel" id="ctCancel">取消</div><div class="modal-primary" id="ctSave">保存</div></div>
+    </div>
+  </div>
+    <!-- v5.12：联系人添加入口对话框（通讯录 / 名片识别） -->
+    <div class="modal-mask" id="ctAddModal">
+      <div class="modal">
+        <div class="modal-title">添加联系人</div>
+        <div class="modal-body">
+          <div class="modal-item" id="ctAddFromContact">从通讯录添加</div>
+          <div class="modal-item" id="ctAddFromOcr">拍摄/选择名片识别</div>
+        </div>
+        <div class="modal-actions"><div class="modal-cancel" id="ctAddCancel">取消</div></div>
+      </div>
+    </div>
+    <!-- v5.07.1 名片识别录入 OCR 弹层 -->
+  <div class="modal-mask" id="ocrModal">
+    <div class="modal ocr-modal">
+      <div class="modal-title">名片识别录入 OCR</div>
+      <div class="modal-body">
+        <div class="form-field"><label>① 选择名片图片（手机可拍照）</label><input type="file" id="ocrFile" accept="image/*" capture="camera"></div>
+        <div class="ocr-preview" id="ocrPreview"></div>
+        <div class="ocr-status" id="ocrTip">请选择名片图片，或手动粘贴名片文字</div>
+        <div class="form-field"><label>② 名片文字（可手动粘贴后解析）</label><textarea id="ocrRaw" rows="4" placeholder="识别结果会显示在这里，也可手动粘贴名片文字"></textarea></div>
+        <div class="ocr-actions"><span class="chip" id="ocrParse">解析文字</span><span class="chip" id="ocrAgain">重新识别</span></div>
+        <div class="form-field"><label>姓名</label><input id="ocrName" placeholder="联系人姓名"></div>
+        <div class="form-field"><label>职务</label><input id="ocrRole" placeholder="如：销售经理"></div>
+        <div class="form-field"><label>电话（多个用顿号分隔）</label><input id="ocrPhone" placeholder="手机号 / 座机"></div>
+        <div class="form-field"><label>邮箱</label><input id="ocrEmail"></div>
+        <div class="form-field"><label>公司（仅参考，不写入联系人）</label><input id="ocrCompany"></div>
+      </div>
+      <div class="modal-actions"><div class="modal-cancel" id="ocrCancel">取消</div><div class="modal-primary" id="ocrFill">填入联系人</div></div>
+    </div>
+  </div>
+  <!-- 通讯录选择弹层 -->
+  <div class="modal-mask" id="contactPickerModal">
+    <div class="modal">
+      <div class="modal-title cp-title"><span>选择通讯录联系人</span><span class="cp-back" id="cpBack">返回</span></div>
+      <div class="modal-search"><input id="cpSearch" placeholder="搜索姓名 / 电话"></div>
+      <div id="cpList"></div>
+      <div class="modal-cancel" id="cpCancel">取消</div>
+    </div>
+  </div>
+  <!-- 通用文字说明编辑弹层 -->
+  <div class="modal-mask" id="textEditModal">
+    <div class="modal">
+      <div class="modal-title" id="teTitle">编辑文字说明</div>
+      <div class="form-field"><textarea id="teInput" rows="5" placeholder="填写文字说明…"></textarea></div>
+      <div class="modal-actions"><div class="modal-cancel" id="teCancel">取消</div><div class="modal-primary" id="teSave">保存</div></div>
+    </div>
+  </div>
+  <!-- v4.76：客户详情选择设备标签 -->
+  <div class="modal-mask" id="equipPickModal">
+    <div class="modal">
+      <div class="modal-title" id="epTitle">选择设备标签</div>
+      <div class="modal-body"><div class="ep-tags" id="epTags"></div>
+        <div class="cu-pick-tools"><input id="epNewTag" placeholder="输入新的设备标签"><span class="add-btn" id="epAddTag">新增</span><span class="tag-del-toggle" id="epDelToggle">删除标签</span></div>
+      </div>
+      <div class="modal-actions"><div class="modal-cancel" id="epCancel">取消</div><div class="modal-primary" id="epSave">确定</div></div>
+    </div>
+  </div>
+  <!-- v4.86：新增/编辑客户 · 客户类型与所属行业「＋选择标签」弹窗 -->
+  <div class="modal-mask" id="cuTagPickModal">
+    <div class="modal">
+      <div class="modal-title" id="cuTagPickTitle">选择标签</div>
+      <div class="modal-body"><div class="ep-tags" id="cuTagPickTags"></div>
+        <div id="cuTagPickDel" style="display:none;margin-top:10px"><span class="tag-del-toggle" id="cuTagPickDelBtn">删除标签</span></div>
+      </div>
+      <div class="modal-actions"><div class="modal-cancel" id="cuTagCancel">取消</div><div class="modal-primary" id="cuTagSave">确定</div></div>
+    </div>
+  </div>
+  <!-- v4.82：新项目归档 —— 选择放入哪个栏目框 -->
+  <div class="modal-mask" id="fpArchiveModal">
+    <div class="modal">
+      <div class="modal-title">项目归档 · 选择栏目</div>
+      <div id="fpArchiveTargets"></div>
+      <div class="modal-cancel" id="fpArchiveCancel">取消</div>
+    </div>
+  </div>
+  <!-- v4.81：新项目选择计划设备标签（与客户编辑资料两栏标签库分别同步） -->
+  <div class="modal-mask" id="fpEquipPickModal">
+    <div class="modal">
+      <div class="modal-title" id="fpeTitle">选择设备标签</div>
+      <div class="modal-body"><div class="ep-tags" id="fpeTags"></div>
+        <div class="cu-pick-tools"><input id="fpeNewTag" placeholder="输入新的设备标签"><span class="add-btn" id="fpeAddTag">新增</span><span class="tag-del-toggle" id="fpeDelToggle">删除标签</span></div>
+      </div>
+      <div class="modal-actions"><div class="modal-cancel" id="fpeCancel">取消</div><div class="modal-primary" id="fpeSave">确定</div></div>
+    </div>
+  </div>
+  <!-- v4.76：客户详情编辑标签内容（品牌/型号/数量，可增减行） -->
+  <div class="modal-mask" id="equipEditModal">
+    <div class="modal">
+      <div class="modal-title" id="eeTitle">编辑标签内容</div>
+      <div class="modal-body">
+        <div class="ee-head"><span>品牌</span><span>型号</span><span>数量</span><span></span></div>
+        <div id="eeRows"></div>
+      </div>
+      <div class="modal-actions"><div class="modal-cancel" id="eeAdd">增加</div><div class="modal-cancel" id="eeMinus">减少</div><div class="modal-primary" id="eeOk">确定</div></div>
+    </div>
+  </div>
+  <!-- 新增商机项目弹层 -->
+  <div class="modal-mask" id="oppModal">
+    <div class="modal">
+      <div class="modal-title" id="oppModalTitle">新增商机项目</div>
+      <div class="modal-body">
+      <div class="form-field"><label>项目名称</label><input id="opName"></div>
+      <div class="form-field"><label>项目时间</label><input id="opTime" type="date"></div>
+      <div class="form-field"><label>项目预算（万元）</label><input id="opBudget" type="number" inputmode="decimal" step="0.1" placeholder="如 20"></div>
+      <div class="form-field"><label>演示情况</label><div class="chips grid-2" id="opDemo"></div></div>
+      <div class="form-field"><label>图纸</label>
+        <div class="gallery" id="opDrawingGallery"></div>
+        <textarea id="opDrawingText" rows="2" placeholder="图纸文字说明（可选）" style="margin-top:8px"></textarea>
+      </div>
+      <div class="form-field"><label>选择客户</label>
+        <div class="pick-box">
+          <input id="opCustSearch" placeholder="输入客户名称检索，点击选择" autocomplete="off">
+          <div class="pick-list" id="opCustList"></div>
+        </div>
+        <input type="hidden" id="opCust">
+      </div>
+      <div class="form-field"><label>项目内容</label><textarea id="opContent" rows="2"></textarea></div>
+      <div class="form-field"><label>项目对接人</label><select id="opContact"></select></div>
+      <div class="form-field"><label>项目决策人</label><select id="opDecision"></select></div>
+      <div class="form-field"><label>方案状态</label><div class="chips wrap" id="opScheme"></div></div>
+      <div class="form-field"><label style="color:#d32f2f">报备情况</label><input id="opReport" placeholder="填写报备情况"></div>
+      <div class="form-field"><label>成交金额（万元）</label><input id="opAmount" type="number" inputmode="decimal" step="0.1" placeholder="如 18.6"></div>
+      <div class="form-field"><label>竞争对手及方案</label><textarea id="opComp" rows="2" placeholder="对手名称及对方方案要点"></textarea></div>
+      <div class="form-field"><label>成交概率</label><div class="chips wrap" id="opProbChips"></div></div>
+      <div class="form-field"><label>针对项目做的工作</label><textarea id="opWork" rows="2"></textarea></div>
+      <div class="form-field"><label>项目状态</label><select id="opGroup"><option>进行中</option><option>完成</option></select></div>
+      <div class="form-field"><label>所在栏（最终处置）</label><select id="opBucket"></select><div class="field-hint" id="opBucketHint"></div></div>
+      <div class="form-field"><label>项目结果</label><div class="chips wrap" id="opResult"></div><div class="field-hint">仅「完成」时必选：成功 / 失败；结束项目按此归入「结束项目」大框</div></div>
+      </div>
+      <div class="modal-actions"><div class="modal-cancel" id="opCancel">取消</div><div class="modal-primary" id="opSave">保存</div></div>
+    </div>
+  </div>
+  <input type="file" id="galleryPicker" accept="image/*" multiple="multiple" style="display:none">
+  <input type="file" id="cameraPicker" accept="image/*" capture="environment" style="display:none">
+  <input type="file" id="filePicker" accept="*/*" multiple style="display:none">
+  <!-- 图片/附件来源选择 -->
+  <div class="modal-mask" id="sourceMenu">
+    <div class="modal">
+      <div class="modal-title">选择来源</div>
+      <div class="modal-item" id="srcGallery">照片图库（可多选）</div>
+      <div class="modal-item" id="srcCamera">拍照</div>
+      <div class="modal-item" id="srcFile">选取文件</div>
+      <div class="modal-cancel" id="srcCancel">取消</div>
+    </div>
+  </div>
+  <!-- 修改密码弹层 -->
+  <div class="modal-mask" id="pwdModal">
+    <div class="modal">
+      <div class="modal-title">修改进入密码</div>
+      <div class="form-field"><label>当前密码</label><input id="pwOld" inputmode="numeric" maxlength="6" placeholder="6 位数字"></div>
+      <div class="form-field"><label>新 6 位数字密码</label><input id="pwNew" inputmode="numeric" maxlength="6"></div>
+      <div class="form-field"><label>确认新密码</label><input id="pwNew2" inputmode="numeric" maxlength="6"></div>
+      <div class="modal-actions"><div class="modal-cancel" id="pwCancel">取消</div><div class="modal-primary" id="pwSave">保存</div></div>
+    </div>
+  </div>
+  <!-- 授权管理弹层（仅所有者可用：生成授权码 / 授权本机） -->
+  <div class="modal-mask" id="licenseModal">
+    <div class="modal modal-scroll">
+      <div class="modal-title lic-mtitle"><span class="lic-back" id="lmBack">‹ 返回</span>授权管理</div>
+      <div class="lic-own">本软件所有权永久归本人所有。未经本人授权，任何人不得安装、复制或使用。</div>
+      <div class="lic-card" style="margin-bottom:12px">
+        <div class="lic-card-row"><span>本机设备码</span><b id="lmDevId">—</b></div>
+        <div class="lic-card-row"><span>授权状态</span><b id="lmStatus">—</b></div>
+        <div class="lic-card-row"><span>所有者身份</span><b id="lmOwnerState">未绑定</b></div>
+      </div>
+      <div id="lmClaimBox" style="display:none">
+        <div class="form-field"><label>身份证号（仅本人可认领）</label><input id="lmId" placeholder="18 位身份证号" autocapitalize="characters" autocomplete="off"></div>
+        <div class="form-field"><label>设置所有者密码（6 位数字，设置后不可更改）</label><input id="lmOwnerPwd" type="password" inputmode="numeric" maxlength="6" placeholder="6 位数字"></div>
+        <div class="modal-primary" id="lmClaim">绑定所有者身份</div>
+      </div>
+      <div id="lmGenBox">
+      <div class="form-field"><label>所有者密码（发码前核验）</label><input id="lmPwd" type="password" inputmode="numeric" maxlength="6" placeholder="6 位数字"></div>
+      <div class="form-field"><label>授权对象设备码</label><input id="lmTarget" placeholder="例如 HF-1A2B-3C4D-5E6F" autocapitalize="characters"></div>
+      <div class="form-field"><label>有效期</label>
+        <select id="lmUntil">
+          <option value="P">永久授权</option>
+          <option value="30">30 天</option>
+          <option value="90">90 天</option>
+          <option value="custom">指定日期</option>
+        </select>
+        <input id="lmDate" type="date" style="display:none;margin-top:8px">
+      </div>
+      <div class="modal-actions"><div class="modal-cancel" id="lmCancel">关闭</div><div class="modal-primary" id="lmGen">生成授权码</div></div>
+      </div>
+      <div class="lic-result" id="lmResultBox" style="display:none">
+        <label>授权码（发给对方填入授权界面）</label>
+        <input id="lmResult" readonly>
+        <div class="modal-primary" id="lmCopy" style="margin-top:8px">复制授权码</div>
+      </div>
+      <div class="lic-hint" id="lmOwnerHint" style="display:none">用所有者码可随时将本机设为永久授权设备：</div>
+      <div id="lmSelfBox" style="display:none">
+        <div class="form-field"><label>所有者码</label><input id="lmOwnerCode" placeholder="HF-P-XXXX-XXXX-XXXX" autocapitalize="characters"></div>
+        <div class="modal-primary" id="lmSelf">授权本机</div>
+      </div>
+      <div class="lic-author">
+        <div class="lic-author-t">作者证书</div>
+        <div class="lic-author-s">作者本人专用 · 任意设备输入特别密码即可永久授权，机器码可不填</div>
+        <div class="form-field"><label>作者机器码（可不填）</label><input id="lmAuthorMachine" placeholder="可不填" autocapitalize="characters"></div>
+        <div class="form-field"><label>作者特别密码</label><input id="lmAuthorCode" placeholder="作者特别密码（身份证号）"></div>
+        <div class="modal-primary" id="lmAuthorBtn" style="margin-top:8px">应用作者证书</div>
+      </div>
+      <div class="sec-title" style="margin-top:14px">已生成授权</div>
+      <div id="lmIssued" class="lic-issued"></div>
+    </div>
+  </div>
+  <!-- 设置昵称弹层 -->
+  <div class="modal-mask" id="nameModal">
+    <div class="modal">
+      <div class="modal-title">设置昵称</div>
+      <div class="form-field"><label>昵称 / 称呼</label><input id="nickInput" placeholder="显示在首页问候与我的页面"></div>
+      <div class="modal-actions"><div class="modal-cancel" id="nickCancel">取消</div><div class="modal-primary" id="nickSave">保存</div></div>
+    </div>
+  </div>
+  <!-- 关于弹层 -->
+  <div class="modal-mask" id="aboutModal">
+    <div class="modal">
+      <div class="modal-title">关于</div>
+      <div class="p" style="font-size:13px;line-height:1.8;color:var(--txt)">鹿台（个人授权版）<br>版本 5.25<br><br>本软件所有权永久归本人所有，未经本人授权，任何人不得安装、复制或使用；每台设备首次进入均须输入本人签发的授权码。<br><br>数据默认仅保存在本机、不注册账号、不主动联网；图片与附件存于应用专属目录，占用设备剩余存储空间。支持导出 / 导入 WPS 兼容的 Excel 表格；同一 WIFI 下可与电脑端经数据中心手动互补客户、联系人、商机与跟进资料，也可选填云端中继 HTTPS 地址与访问令牌，在任意网络下与安卓 / 苹果 / 电脑三端互通（不填地址即完全离线）。换机或重装前，可用「备份数据」导出备份包，再在新机用「从备份恢复」导入还原。</div>
+      <div class="modal-cancel" id="aboutClose">关闭</div>
+    </div>
+  </div>
+  <!-- 数据互通中心（v5.03：一键互补 + 折叠高级项） -->
+  <div class="modal-mask" id="syncModal">
+    <div class="modal" style="max-width:440px">
+      <div class="modal-title">数据互通</div>
+      <div class="dc-hero">
+        <div class="dc-hero-title">⚡ 同一局域网 · 一键互补</div>
+        <div id="dcStatus" class="dc-status">电脑需打开且在同一 WiFi；点下方按钮会自动查找。</div>
+        <div class="lic-primary" id="dcOneKey">一键互补</div>
+        <div class="dc-links">
+          <span class="dc-link" id="dcScanQr">首次配对：扫码连接电脑</span>
+          <span class="dc-link" id="dcAdvancedOpen">高级设置</span>
+        </div>
+        <div class="dc-note" id="dcScanHint">只补充资料，不会自动删除；配对一次后，以后一点即可。</div>
+      </div>
+      <!-- 扫码取景层：优先实时相机取景自动识别，失败自动降级为拍照/相册解码 -->
+      <div id="qrScanBox" style="display:none;position:fixed;inset:0;background:#000;z-index:10001;flex-direction:column;align-items:center;justify-content:center;padding:20px;box-sizing:border-box">
+        <div style="color:#fff;font-size:16px;margin-bottom:6px;text-align:center">扫描电脑上的二维码</div>
+        <div id="qrHint" style="color:#bbb;font-size:12px;line-height:1.6;margin-bottom:14px;text-align:center">将二维码放入框内，自动识别</div>
+        <!-- 实时取景区 -->
+        <div id="qrLiveBox" style="position:relative;width:min(86vw,320px);height:min(86vw,320px);border-radius:12px;overflow:hidden;background:#111;display:none">
+          <video id="qrVideo" playsinline autoplay muted style="width:100%;height:100%;object-fit:cover"></video>
+          <div id="qrFrame" style="position:absolute;left:9%;top:9%;width:82%;height:82%;box-sizing:border-box;border:2px solid rgba(212,175,106,.9);border-radius:10px;box-shadow:0 0 0 9999px rgba(0,0,0,.35)">
+            <div style="position:absolute;left:0;top:0;width:22px;height:22px;border-left:3px solid #d4af6a;border-top:3px solid #d4af6a;border-radius:6px 0 0 0"></div>
+            <div style="position:absolute;right:0;top:0;width:22px;height:22px;border-right:3px solid #d4af6a;border-top:3px solid #d4af6a;border-radius:0 6px 0 0"></div>
+            <div style="position:absolute;left:0;bottom:0;width:22px;height:22px;border-left:3px solid #d4af6a;border-bottom:3px solid #d4af6a;border-radius:0 0 0 6px"></div>
+            <div style="position:absolute;right:0;bottom:0;width:22px;height:22px;border-right:3px solid #d4af6a;border-bottom:3px solid #d4af6a;border-radius:0 0 6px 0"></div>
+          </div>
+        </div>
+        <!-- 降级说明 + 按钮区 -->
+        <div id="qrFallback" style="display:flex;flex-direction:column;align-items:center">
+          <div style="color:#bbb;font-size:12px;line-height:1.7;margin-bottom:12px;text-align:center">实时取景不可用，请拍照或从相册选择二维码</div>
+          <div class="lic-primary" id="qrTakePhoto" style="width:220px;margin-top:8px;background:#d4af6a;color:#3a2c10">打开相机拍照</div>
+          <div class="modal-cancel" id="qrPickAlbum" style="width:220px;margin-top:14px;background:#fff">从相册选图</div>
+        </div>
+        <div class="modal-cancel" id="qrCancel" style="width:220px;margin-top:18px;background:transparent;color:#fff;border:1px solid #666">取消</div>
+        <canvas id="qrCanvas" style="display:none"></canvas>
+        <input type="file" id="qrFileInput" accept="image/*" capture="environment" style="display:none">
+        <input type="file" id="qrAlbumInput" accept="image/*" style="display:none">
+      </div>
+      <details id="dcAdvanced" class="dc-advanced">
+        <summary>地址、逐条核对与同步前回滚</summary>
+        <div class="form-field"><label>数据中心地址（自动查找或扫码配对后记住）</label><input id="dcUrl" placeholder="留空自动发现，或填 http://电脑IP:8740"></div>
+        <div class="form-field"><label>访问令牌（仅云端中继需要，局域网留空）</label><input id="dcToken" placeholder="可选：三端填同一令牌"></div>
+        <div class="form-field"><label>本机名称（用于标记数据来源）</label><input id="dcDevice" placeholder="例如：我的手机"></div>
+        <div class="dc-adv-actions"><div class="modal-cancel" id="dcCompare">连接并比较</div><div class="modal-primary" id="dcApply">应用所选</div></div>
+        <div class="dc-tools" style="display:flex;gap:8px;margin-bottom:6px;flex-wrap:wrap">
+          <div class="chip" id="dcAll" style="font-size:12px">全选</div>
+          <div class="chip" id="dcNone" style="font-size:12px">取消全选</div>
+          <div class="chip" id="dcRec" style="font-size:12px">推荐方向</div>
+        </div>
+        <div id="dcList" style="flex:1;min-height:80px;max-height:32vh;overflow-y:auto;border:1px solid var(--line);border-radius:12px;padding:8px;background:#fff"></div>
+      <div id="dcAutoRow" style="display:none;font-size:12px;color:var(--sub);margin:-2px 0 8px"><label style="display:flex;align-items:center;gap:6px;cursor:pointer"><input type="checkbox" id="dcAuto" checked style="width:16px;height:16px"> 电脑端自动接收数据中心的新变更</label></div>
+        <div style="font-size:11px;color:var(--sub);text-align:right;margin-top:6px"><span id="dcRestore" style="cursor:pointer;text-decoration:underline">恢复同步前数据</span></div>
+      </details>
+      <div class="modal-actions"><div class="modal-cancel" id="syncCancel">关闭</div></div>
+    </div>
+  </div>
+  <!-- 图片大图预览 -->
+  <div class="modal-mask" id="imgPreview">
+    <div class="img-prev-x" id="imgPreviewClose">×</div>
+    <img class="img-prev-img" id="imgPreviewImg" alt="">
+  </div>
+  <div class="toast" id="toast"></div>
+</div>
+
+<script src="jsqr.js"></script>
+<script src="app.js?v=20261202d"></script>
+<script src="features_perf.js?v=20261202e"></script>
+<script src="features_v5071.js"></script><script src="features_v512.js?v=20261202d"></script><script src="features_v515.js?v=20261202d"></script><script src="fengniao-key.js?v=20261204d"></script><script src="features_leads.js?v=20261204d"></script><script src="sync.js"></script>
+<script>/* v4.56 双保险：静态 defer 加载为主；__loadXlsx 升级为「真正会加载」的兜底。
+   旧版只检查 XLSX 在不在、不在就报错，静态加载偶发失败（老 WebView / 资源被拦 / 首屏未及加载）时
+   用户点「打开文件夹」就卡在「表格组件未就绪」。现在动态插入 script 并轮询确认 XLSX 全局出现，
+   即使 onload 不触发也能靠轮询救回；12 秒超时兜底，绝不再只报一句「未就绪」。 */
+window.__xlsxLoadPromise=null;
+window.__loadXlsx=function(){
+  if(window.XLSX) return Promise.resolve();
+  if(window.__xlsxLoadPromise) return window.__xlsxLoadPromise;
+  window.__xlsxLoadPromise=new Promise(function(res,rej){
+    var done=false;
+    var poll=setInterval(function(){
+      if(window.XLSX){ if(done) return; done=true; clearInterval(poll); clearTimeout(to); res(); }
+    },80);
+    var to=setTimeout(function(){
+      if(done) return; done=true; clearInterval(poll);
+      window.__xlsxLoadPromise=null;
+      rej(new Error("xlsx load timeout"));
+    },12000);
+    try{
+      var s=document.createElement("script");
+      s.src="xlsx.js";
+      s.onload=function(){ if(window.XLSX && !done){ done=true; clearInterval(poll); clearTimeout(to); res(); } };
+      s.onerror=function(){ /* 不立即判失败，交给轮询 / 超时兜底 */ };
+      document.head.appendChild(s);
+    }catch(e){ if(!done){ done=true; clearInterval(poll); clearTimeout(to); window.__xlsxLoadPromise=null; rej(e); } }
+  });
+  return window.__xlsxLoadPromise;
+};
+</script>
+<script src="xlsx.js" defer></script>
+</body>
+</html>
