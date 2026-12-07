@@ -1,0 +1,64 @@
+/* 鹿台 iOS / iPhone 17 灵动岛适配。加载顺序需晚于原有内联样式与 gold-theme.css。 */
+:root {
+  --lutai-safe-top: env(safe-area-inset-top, 0px);
+  --lutai-safe-bottom: env(safe-area-inset-bottom, 0px);
+  --lutai-safe-left: env(safe-area-inset-left, 0px);
+  --lutai-safe-right: env(safe-area-inset-right, 0px);
+}
+
+html, body {
+  padding-top: 0;
+}
+
+/* 主容器整体下移，避开状态栏与灵动岛所占区域 */
+.phone {
+  padding-top: var(--lutai-safe-top);
+  padding-left: var(--lutai-safe-left);
+  padding-right: var(--lutai-safe-right);
+}
+
+/* 顶栏：在原有 18px 基础上叠加安全区，确保标题不进入灵动岛范围 */
+.topbar {
+  padding-top: calc(18px + var(--lutai-safe-top));
+  min-height: calc(56px + var(--lutai-safe-top));
+}
+
+/* 底部导航与 Home Indicator */
+.tabbar {
+  padding-bottom: calc(6px + var(--lutai-safe-bottom));
+}
+
+/* 弹层：不要让内容顶到灵动岛或 Home Indicator */
+.modal-mask {
+  padding-top: calc(16px + var(--lutai-safe-top));
+  padding-bottom: calc(16px + var(--lutai-safe-bottom));
+}
+
+.modal {
+  max-height: calc(100dvh - var(--lutai-safe-top) - var(--lutai-safe-bottom) - 32px);
+  overflow-y: auto;
+}
+
+/* 全屏遮罩类页面（退出页、二维码扫描）同样留出安全区 */
+.ex-screen,
+#qrScanBox {
+  padding-top: calc(20px + var(--lutai-safe-top));
+  padding-bottom: calc(20px + var(--lutai-safe-bottom));
+}
+
+/* 防止横向安全区内按钮被切掉 */
+button, input, select, textarea {
+  max-width: 100%;
+}
+
+/* iOS 聚焦字号 <16px 会自动放大页面：移动端统一提到 16px */
+@media (max-width:899px){
+  .cu-pick-tools input,
+  .inline-tag-input,
+  .fd-cat-select,
+  .pay-ratio-input,
+  .pay-mix-input,
+  .ee-field {
+    font-size: 16px !important;
+  }
+}
