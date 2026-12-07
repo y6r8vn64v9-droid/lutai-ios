@@ -2,8 +2,6 @@ import Foundation
 import ActivityKit
 
 public struct LutaiActivityAttributes: ActivityAttributes {
-    public typealias ContentState = LutaiActivityAttributes.ContentState
-
     public var title: String
 
     public init(title: String) {
