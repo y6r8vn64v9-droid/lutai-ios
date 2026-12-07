@@ -61,18 +61,18 @@ public class LiveActivityPlugin: CAPPlugin, CAPBridgedPlugin {
             for activity in Activity<LutaiActivityAttributes>.activities {
                 await activity.update(using: state)
             }
-            call.resolve(nil)
+            call.resolve([:])
         }
     }
 
     @objc public func end(_ call: CAPPluginCall) {
         guard #available(iOS 16.1, *) else {
-            call.resolve(nil)
+            call.resolve([:])
             return
         }
         Task {
             await endAllActivitiesAsync()
-            call.resolve(nil)
+            call.resolve([:])
         }
     }
 
