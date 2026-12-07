@@ -1,0 +1,22 @@
+{
+  "appId": "com.haofeng.cq3",
+  "appName": "客户管理系统",
+  "webDir": "www",
+  "bundledWebRuntime": false,
+  "server": {
+    "iosScheme": "capacitor"
+  },
+  "ios": {
+    "contentInset": "never",
+    "scrollEnabled": false,
+    "limitsNavigationsToAppBoundDomains": false
+  },
+  "plugins": {
+    "Filesystem": {},
+    "App": {},
+    "Browser": {},
+    "Share": {},
+    "Haptics": {},
+    "LiveActivity": {}
+  }
+}
